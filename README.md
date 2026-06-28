@@ -3,11 +3,9 @@
 A from-scratch implementation and comparison of two semantic segmentation architectures — **UNet (with a ResNet50 encoder)** and **DeepLabV3+ (with a Xception encoder and ASPP module)** — trained and evaluated on the **CamVid** dataset.
 
 <p align="center">
-  <img src="U-net\visualizations\combined_images.png"  alt="Sample predictions: input image, ground truth mask, and model prediction  For U-net model" width="100%">
+  <img src="linkedin_post_deeplab_vs_unet.png"  alt="Sample predictions: input image, ground truth mask, and model prediction  For U-net model" width="100%">
 </p>
-<p align="center">
-  <img src="DeepLabv3+\Visualization\comparison1.PNG" alt="Sample predictions: input image, ground truth mask, and model prediction For Deeplabv3+ model" width="100%">
-</p>
+
 
 <p align="center">
   <em>Left to right: input frame — ground truth mask — model prediction</em>
