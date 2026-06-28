@@ -1,0 +1,41 @@
+======================================================================
+TEST SET METRICS
+======================================================================
+
+Overall Metrics:
+  Pixel Accuracy: 0.8793 (87.93%)
+  Mean IoU:       0.4327
+
+Per-Class IoU:
+Class Index  Class Name           Avg IoU      Num Samples 
+------------------------------------------------------------
+0            Animal               0.1111      4           
+1            Archway              0.1734      9           
+2            Bicyclist            0.4015      24          
+3            Bridge               0.0000      2           
+4            Building             0.7633      29          
+5            Car                  0.7730      28          
+6            CartLuggagePram      0.0875      26          
+7            Child                0.2345      9           
+8            Column_Pole          0.2627      29          
+9            Fence                0.4272      18          
+10           LaneMkgsDriv         0.5590      29          
+11           LaneMkgsNonDriv      0.0000      2           
+12           Misc_Text            0.3046      29          
+13           MotorcycleScooter    0.0000      1           
+14           OtherMoving          0.2788      26          
+15           ParkingBlock         0.5119      13          
+16           Pedestrian           0.4563      29          
+17           Road                 0.9076      29          
+18           RoadShoulder         0.3739      5           
+19           Sidewalk             0.7450      29          
+20           SignSymbol           0.2343      23          
+21           Sky                  0.9159      29          
+22           SUVPickupTruck       0.3288      22          
+23           TrafficCone          0.0000      1           
+24           TrafficLight         0.3931      28          
+26           Tree                 0.6729      28          
+27           Truck_Bus            0.3448      11          
+29           VegetationMisc       0.3000      20          
+30           Void                 0.3672      29          
+31           Wall                 0.4516      25          

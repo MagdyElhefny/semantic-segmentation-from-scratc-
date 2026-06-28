@@ -1,0 +1,1179 @@
+Epoch 1/200
+    batch 10/93 | loss=3.4852 | acc=0.0165
+    batch 20/93 | loss=3.3557 | acc=0.0120
+    batch 30/93 | loss=3.2632 | acc=0.0498
+    batch 40/93 | loss=3.1753 | acc=0.1751
+    batch 50/93 | loss=3.1172 | acc=0.2470
+    batch 60/93 | loss=2.8985 | acc=0.3313
+    batch 70/93 | loss=2.8871 | acc=0.4178
+    batch 80/93 | loss=2.8327 | acc=0.4698
+    batch 90/93 | loss=2.7436 | acc=0.5476
+  train_loss=3.1189 train_acc=0.2350 | val_loss=2.6253 val_acc=0.6099 val_mIoU=0.1384 | lr=3.00e-04 | time=19.7s
+  -> Best model  (val_loss=2.6253)
+
+Epoch 2/200
+    batch 10/93 | loss=2.7734 | acc=0.4763
+    batch 20/93 | loss=2.5780 | acc=0.6497
+    batch 30/93 | loss=2.5981 | acc=0.6298
+    batch 40/93 | loss=2.4802 | acc=0.7242
+    batch 50/93 | loss=2.5149 | acc=0.6520
+    batch 60/93 | loss=2.4196 | acc=0.6705
+    batch 70/93 | loss=2.4064 | acc=0.6896
+    batch 80/93 | loss=2.3630 | acc=0.6744
+    batch 90/93 | loss=2.1803 | acc=0.7752
+  train_loss=2.5274 train_acc=0.6435 | val_loss=2.1575 val_acc=0.7272 val_mIoU=0.1683 | lr=3.00e-04 | time=20.2s
+  ->  Best model (val_loss=2.1575)
+
+Epoch 3/200
+    batch 10/93 | loss=2.1785 | acc=0.7807
+    batch 20/93 | loss=2.1757 | acc=0.7207
+    batch 30/93 | loss=2.1658 | acc=0.7409
+    batch 40/93 | loss=2.1297 | acc=0.7441
+    batch 50/93 | loss=2.2477 | acc=0.6930
+    batch 60/93 | loss=2.0238 | acc=0.7318
+    batch 70/93 | loss=1.9600 | acc=0.7793
+    batch 80/93 | loss=2.0112 | acc=0.7065
+    batch 90/93 | loss=1.8571 | acc=0.8054
+  train_loss=2.1268 train_acc=0.7259 | val_loss=1.8927 val_acc=0.7893 val_mIoU=0.1938 | lr=3.00e-04 | time=20.8s
+  ->  Best model (val_loss=1.8927)
+
+Epoch 4/200
+    batch 10/93 | loss=1.9273 | acc=0.7170
+    batch 20/93 | loss=1.7874 | acc=0.7916
+    batch 30/93 | loss=1.8910 | acc=0.7427
+    batch 40/93 | loss=1.8511 | acc=0.7353
+    batch 50/93 | loss=1.8147 | acc=0.7439
+    batch 60/93 | loss=1.8099 | acc=0.7595
+    batch 70/93 | loss=1.7445 | acc=0.7567
+    batch 80/93 | loss=1.7893 | acc=0.7362
+    batch 90/93 | loss=1.7190 | acc=0.7643
+  train_loss=1.8182 train_acc=0.7577 | val_loss=1.6009 val_acc=0.8102 val_mIoU=0.2107 | lr=3.00e-04 | time=20.2s
+  ->  Best model (val_loss=1.6009)
+
+Epoch 5/200
+    batch 10/93 | loss=1.7150 | acc=0.7554
+    batch 20/93 | loss=1.5651 | acc=0.7529
+    batch 30/93 | loss=1.6737 | acc=0.7796
+    batch 40/93 | loss=1.5954 | acc=0.7576
+    batch 50/93 | loss=1.5757 | acc=0.7402
+    batch 60/93 | loss=1.4009 | acc=0.8227
+    batch 70/93 | loss=1.4244 | acc=0.7950
+    batch 80/93 | loss=1.5375 | acc=0.7647
+    batch 90/93 | loss=1.4920 | acc=0.7103
+  train_loss=1.5621 train_acc=0.7764 | val_loss=1.3323 val_acc=0.8145 val_mIoU=0.2119 | lr=3.00e-04 | time=20.0s
+  ->  Best model (val_loss=1.3323)
+
+Epoch 6/200
+    batch 10/93 | loss=1.4278 | acc=0.7751
+    batch 20/93 | loss=1.3445 | acc=0.7969
+    batch 30/93 | loss=1.4344 | acc=0.7722
+    batch 40/93 | loss=1.3856 | acc=0.8113
+    batch 50/93 | loss=1.4086 | acc=0.7776
+    batch 60/93 | loss=1.2592 | acc=0.8282
+    batch 70/93 | loss=1.1914 | acc=0.8342
+    batch 80/93 | loss=1.4706 | acc=0.7468
+    batch 90/93 | loss=1.2194 | acc=0.8259
+  train_loss=1.3842 train_acc=0.7820 | val_loss=1.1882 val_acc=0.8192 val_mIoU=0.2212 | lr=3.00e-04 | time=20.2s
+  ->  Best model (val_loss=1.1882)
+
+Epoch 7/200
+    batch 10/93 | loss=1.2727 | acc=0.8144
+    batch 20/93 | loss=1.1590 | acc=0.8169
+    batch 30/93 | loss=1.2461 | acc=0.8056
+    batch 40/93 | loss=1.2061 | acc=0.7976
+    batch 50/93 | loss=1.3933 | acc=0.7211
+    batch 60/93 | loss=1.0666 | acc=0.8607
+    batch 70/93 | loss=1.0687 | acc=0.8644
+    batch 80/93 | loss=1.1830 | acc=0.7940
+    batch 90/93 | loss=1.1673 | acc=0.8233
+  train_loss=1.2167 train_acc=0.7940 | val_loss=1.0474 val_acc=0.8263 val_mIoU=0.2225 | lr=3.00e-04 | time=20.4s
+  -> Best model (val_loss=1.0474)
+
+Epoch 8/200
+    batch 10/93 | loss=1.0747 | acc=0.8027
+    batch 20/93 | loss=1.0832 | acc=0.8067
+    batch 30/93 | loss=1.0123 | acc=0.8329
+    batch 40/93 | loss=1.0315 | acc=0.8178
+    batch 50/93 | loss=1.0128 | acc=0.8158
+    batch 60/93 | loss=1.0037 | acc=0.8371
+    batch 70/93 | loss=0.9417 | acc=0.8148
+    batch 80/93 | loss=1.1156 | acc=0.7918
+    batch 90/93 | loss=0.9435 | acc=0.8386
+  train_loss=1.0914 train_acc=0.8004 | val_loss=0.9681 val_acc=0.8179 val_mIoU=0.2195 | lr=3.00e-04 | time=20.2s
+  ->  Best model (val_loss=0.9681)
+
+Epoch 9/200
+    batch 10/93 | loss=0.9939 | acc=0.8338
+    batch 20/93 | loss=0.9808 | acc=0.8233
+    batch 30/93 | loss=0.9613 | acc=0.8277
+    batch 40/93 | loss=0.9662 | acc=0.8151
+    batch 50/93 | loss=1.1215 | acc=0.7670
+    batch 60/93 | loss=1.0180 | acc=0.7991
+    batch 70/93 | loss=0.9894 | acc=0.7959
+    batch 80/93 | loss=0.9609 | acc=0.8002
+    batch 90/93 | loss=0.9048 | acc=0.8397
+  train_loss=1.0044 train_acc=0.8015 | val_loss=0.8650 val_acc=0.8269 val_mIoU=0.2261 | lr=3.00e-04 | time=20.4s
+  ->  Best model (val_loss=0.8650)
+
+Epoch 10/200
+    batch 10/93 | loss=0.8616 | acc=0.8271
+    batch 20/93 | loss=0.7736 | acc=0.8649
+    batch 30/93 | loss=1.0308 | acc=0.7826
+    batch 40/93 | loss=0.9311 | acc=0.7966
+    batch 50/93 | loss=0.9655 | acc=0.7843
+    batch 60/93 | loss=0.8960 | acc=0.8066
+    batch 70/93 | loss=0.7622 | acc=0.8384
+    batch 80/93 | loss=1.0672 | acc=0.7446
+    batch 90/93 | loss=0.8807 | acc=0.8274
+  train_loss=0.9233 train_acc=0.8058 | val_loss=0.8252 val_acc=0.8231 val_mIoU=0.2245 | lr=3.00e-04 | time=19.9s
+  ->   Best model (val_loss=0.8252)
+
+Epoch 11/200
+    batch 10/93 | loss=0.8208 | acc=0.8263
+    batch 20/93 | loss=0.9045 | acc=0.8456
+    batch 30/93 | loss=1.0081 | acc=0.7673
+    batch 40/93 | loss=0.7562 | acc=0.8583
+    batch 50/93 | loss=0.9198 | acc=0.7848
+    batch 60/93 | loss=0.6724 | acc=0.8793
+    batch 70/93 | loss=0.8036 | acc=0.8455
+    batch 80/93 | loss=0.9396 | acc=0.8018
+    batch 90/93 | loss=1.1702 | acc=0.7235
+  train_loss=0.8699 train_acc=0.8091 | val_loss=0.7487 val_acc=0.8324 val_mIoU=0.2328 | lr=3.00e-04 | time=20.8s
+  ->  Best model (val_loss=0.7487)
+
+Epoch 12/200
+    batch 10/93 | loss=0.7809 | acc=0.8262
+    batch 20/93 | loss=0.7388 | acc=0.8321
+    batch 30/93 | loss=0.6611 | acc=0.8598
+    batch 40/93 | loss=0.8389 | acc=0.7991
+    batch 50/93 | loss=0.8409 | acc=0.8170
+    batch 60/93 | loss=0.7639 | acc=0.8353
+    batch 70/93 | loss=1.0496 | acc=0.7345
+    batch 80/93 | loss=0.6144 | acc=0.8827
+    batch 90/93 | loss=0.8468 | acc=0.8085
+  train_loss=0.7981 train_acc=0.8199 | val_loss=0.7389 val_acc=0.8315 val_mIoU=0.2366 | lr=3.00e-04 | time=20.3s
+  ->  Best model (val_loss=0.7389)
+
+Epoch 13/200
+    batch 10/93 | loss=0.7903 | acc=0.8129
+    batch 20/93 | loss=0.5923 | acc=0.8854
+    batch 30/93 | loss=1.0888 | acc=0.7462
+    batch 40/93 | loss=0.6388 | acc=0.8591
+    batch 50/93 | loss=0.9972 | acc=0.7654
+    batch 60/93 | loss=0.7642 | acc=0.8218
+    batch 70/93 | loss=0.7069 | acc=0.8553
+    batch 80/93 | loss=0.9160 | acc=0.7930
+    batch 90/93 | loss=0.6604 | acc=0.8534
+  train_loss=0.7756 train_acc=0.8219 | val_loss=0.7166 val_acc=0.8399 val_mIoU=0.2525 | lr=3.00e-04 | time=20.3s
+  -> تم حفظ أفضل موديل (val_loss=0.7166)
+
+Epoch 14/200
+    batch 10/93 | loss=0.8665 | acc=0.7955
+    batch 20/93 | loss=0.7111 | acc=0.8421
+    batch 30/93 | loss=0.7207 | acc=0.8446
+    batch 40/93 | loss=0.7778 | acc=0.8129
+    batch 50/93 | loss=0.8435 | acc=0.8035
+    batch 60/93 | loss=0.6401 | acc=0.8529
+    batch 70/93 | loss=0.6528 | acc=0.8446
+    batch 80/93 | loss=1.0689 | acc=0.7409
+    batch 90/93 | loss=0.7423 | acc=0.8178
+  train_loss=0.7366 train_acc=0.8293 | val_loss=0.6873 val_acc=0.8384 val_mIoU=0.2502 | lr=3.00e-04 | time=19.9s
+  ->  Best model (val_loss=0.6873)
+
+Epoch 15/200
+    batch 10/93 | loss=0.7543 | acc=0.8198
+    batch 20/93 | loss=0.7027 | acc=0.8287
+    batch 30/93 | loss=0.8932 | acc=0.7782
+    batch 40/93 | loss=0.6577 | acc=0.8353
+    batch 50/93 | loss=0.6605 | acc=0.8419
+    batch 60/93 | loss=0.8825 | acc=0.7695
+    batch 70/93 | loss=0.6833 | acc=0.8294
+    batch 80/93 | loss=0.7062 | acc=0.8204
+    batch 90/93 | loss=0.6045 | acc=0.8592
+  train_loss=0.7028 train_acc=0.8341 | val_loss=0.6588 val_acc=0.8382 val_mIoU=0.2544 | lr=3.00e-04 | time=20.1s
+  ->  Best model (val_loss=0.6588)
+
+Epoch 16/200
+    batch 10/93 | loss=0.7650 | acc=0.8308
+    batch 20/93 | loss=0.6269 | acc=0.8503
+    batch 30/93 | loss=0.5621 | acc=0.8729
+    batch 40/93 | loss=0.7033 | acc=0.8310
+    batch 50/93 | loss=0.7768 | acc=0.8218
+    batch 60/93 | loss=0.6936 | acc=0.8486
+    batch 70/93 | loss=0.8747 | acc=0.7842
+    batch 80/93 | loss=0.6472 | acc=0.8512
+    batch 90/93 | loss=0.6383 | acc=0.8406
+  train_loss=0.6866 train_acc=0.8353 | val_loss=0.6477 val_acc=0.8455 val_mIoU=0.2671 | lr=3.00e-04 | time=20.5s
+  ->  Best model (val_loss=0.6477)
+
+Epoch 17/200
+    batch 10/93 | loss=0.6024 | acc=0.8487
+    batch 20/93 | loss=0.5101 | acc=0.8798
+    batch 30/93 | loss=0.6132 | acc=0.8534
+    batch 40/93 | loss=0.6953 | acc=0.8383
+    batch 50/93 | loss=0.6750 | acc=0.8316
+    batch 60/93 | loss=0.6578 | acc=0.8473
+    batch 70/93 | loss=0.7227 | acc=0.8184
+    batch 80/93 | loss=0.9012 | acc=0.7486
+    batch 90/93 | loss=0.5335 | acc=0.8942
+  train_loss=0.6654 train_acc=0.8391 | val_loss=0.6270 val_acc=0.8469 val_mIoU=0.2720 | lr=3.00e-04 | time=20.1s
+  ->  Best model (val_loss=0.6270)
+
+Epoch 18/200
+    batch 10/93 | loss=0.6196 | acc=0.8276
+    batch 20/93 | loss=0.7310 | acc=0.8210
+    batch 30/93 | loss=0.7789 | acc=0.8070
+    batch 40/93 | loss=0.5492 | acc=0.8719
+    batch 50/93 | loss=0.5255 | acc=0.8825
+    batch 60/93 | loss=0.5571 | acc=0.8582
+    batch 70/93 | loss=0.5006 | acc=0.8807
+    batch 80/93 | loss=0.5431 | acc=0.8749
+    batch 90/93 | loss=0.6338 | acc=0.8504
+  train_loss=0.6593 train_acc=0.8372 | val_loss=0.6141 val_acc=0.8442 val_mIoU=0.2771 | lr=3.00e-04 | time=20.4s
+  ->  Best model (val_loss=0.6141)
+
+Epoch 19/200
+    batch 10/93 | loss=0.5861 | acc=0.8514
+    batch 20/93 | loss=0.6267 | acc=0.8529
+    batch 30/93 | loss=0.5899 | acc=0.8460
+    batch 40/93 | loss=0.6225 | acc=0.8441
+    batch 50/93 | loss=0.6772 | acc=0.8333
+    batch 60/93 | loss=0.4979 | acc=0.8813
+    batch 70/93 | loss=0.6447 | acc=0.8438
+    batch 80/93 | loss=0.6450 | acc=0.8415
+    batch 90/93 | loss=0.5430 | acc=0.8663
+  train_loss=0.6384 train_acc=0.8395 | val_loss=0.5925 val_acc=0.8495 val_mIoU=0.2795 | lr=3.00e-04 | time=19.9s
+  ->  Best model (val_loss=0.5925)
+
+Epoch 20/200
+    batch 10/93 | loss=0.5070 | acc=0.8743
+    batch 20/93 | loss=0.5885 | acc=0.8549
+    batch 30/93 | loss=0.6429 | acc=0.8124
+    batch 40/93 | loss=0.5511 | acc=0.8607
+    batch 50/93 | loss=0.6467 | acc=0.8286
+    batch 60/93 | loss=0.7189 | acc=0.8195
+    batch 70/93 | loss=0.5178 | acc=0.8687
+    batch 80/93 | loss=0.6879 | acc=0.8149
+    batch 90/93 | loss=0.4527 | acc=0.8950
+  train_loss=0.6011 train_acc=0.8491 | val_loss=0.5766 val_acc=0.8559 val_mIoU=0.2949 | lr=3.00e-04 | time=19.6s
+  ->  Best model (val_loss=0.5766)
+
+Epoch 21/200
+    batch 10/93 | loss=0.5908 | acc=0.8427
+    batch 20/93 | loss=0.4345 | acc=0.9057
+    batch 30/93 | loss=0.6365 | acc=0.8417
+    batch 40/93 | loss=0.4773 | acc=0.8791
+    batch 50/93 | loss=0.9292 | acc=0.7825
+    batch 60/93 | loss=0.6901 | acc=0.8462
+    batch 70/93 | loss=0.4948 | acc=0.8729
+    batch 80/93 | loss=0.5236 | acc=0.8596
+    batch 90/93 | loss=0.7254 | acc=0.8293
+  train_loss=0.5895 train_acc=0.8530 | val_loss=0.5638 val_acc=0.8589 val_mIoU=0.2987 | lr=3.00e-04 | time=19.8s
+  ->  Best model (val_loss=0.5638)
+
+Epoch 22/200
+    batch 10/93 | loss=0.5961 | acc=0.8341
+    batch 20/93 | loss=0.5569 | acc=0.8620
+    batch 30/93 | loss=0.6212 | acc=0.8410
+    batch 40/93 | loss=0.4810 | acc=0.8828
+    batch 50/93 | loss=0.7923 | acc=0.7870
+    batch 60/93 | loss=0.6295 | acc=0.8307
+    batch 70/93 | loss=0.5042 | acc=0.8695
+    batch 80/93 | loss=0.5316 | acc=0.8691
+    batch 90/93 | loss=0.5416 | acc=0.8616
+  train_loss=0.5739 train_acc=0.8538 | val_loss=0.5518 val_acc=0.8599 val_mIoU=0.2996 | lr=3.00e-04 | time=19.8s
+  ->  Best model (val_loss=0.5518)
+
+Epoch 23/200
+    batch 10/93 | loss=0.5109 | acc=0.8604
+    batch 20/93 | loss=0.6185 | acc=0.8488
+    batch 30/93 | loss=0.8562 | acc=0.7994
+    batch 40/93 | loss=0.6561 | acc=0.8216
+    batch 50/93 | loss=0.8801 | acc=0.7688
+    batch 60/93 | loss=0.5064 | acc=0.8728
+    batch 70/93 | loss=0.3804 | acc=0.9148
+    batch 80/93 | loss=0.5505 | acc=0.8496
+    batch 90/93 | loss=0.5926 | acc=0.8353
+  train_loss=0.5862 train_acc=0.8496 | val_loss=0.5841 val_acc=0.8502 val_mIoU=0.2961 | lr=3.00e-04 | time=20.0s
+
+Epoch 24/200
+    batch 10/93 | loss=0.5685 | acc=0.8539
+    batch 20/93 | loss=0.4282 | acc=0.8919
+    batch 30/93 | loss=0.4605 | acc=0.8947
+    batch 40/93 | loss=0.4772 | acc=0.8796
+    batch 50/93 | loss=0.6779 | acc=0.8304
+    batch 60/93 | loss=0.4669 | acc=0.8812
+    batch 70/93 | loss=0.4396 | acc=0.8834
+    batch 80/93 | loss=0.5601 | acc=0.8412
+    batch 90/93 | loss=0.4154 | acc=0.8962
+  train_loss=0.5654 train_acc=0.8531 | val_loss=0.5460 val_acc=0.8592 val_mIoU=0.2981 | lr=3.00e-04 | time=20.6s
+  ->  Best model(val_loss=0.5460)
+
+Epoch 25/200
+    batch 10/93 | loss=0.7041 | acc=0.8076
+    batch 20/93 | loss=0.5598 | acc=0.8497
+    batch 30/93 | loss=0.5026 | acc=0.8681
+    batch 40/93 | loss=0.4346 | acc=0.8900
+    batch 50/93 | loss=0.5179 | acc=0.8662
+    batch 60/93 | loss=0.3735 | acc=0.9010
+    batch 70/93 | loss=0.5622 | acc=0.8430
+    batch 80/93 | loss=0.7223 | acc=0.8053
+    batch 90/93 | loss=0.3442 | acc=0.9169
+  train_loss=0.5486 train_acc=0.8571 | val_loss=0.5417 val_acc=0.8588 val_mIoU=0.3046 | lr=3.00e-04 | time=20.5s
+  -> Best model (val_loss=0.5417)
+
+Epoch 26/200
+    batch 10/93 | loss=0.4890 | acc=0.8833
+    batch 20/93 | loss=0.6088 | acc=0.8461
+    batch 30/93 | loss=0.8249 | acc=0.7970
+    batch 40/93 | loss=0.5474 | acc=0.8582
+    batch 50/93 | loss=0.5355 | acc=0.8667
+    batch 60/93 | loss=0.4936 | acc=0.8740
+    batch 70/93 | loss=0.5693 | acc=0.8541
+    batch 80/93 | loss=0.4666 | acc=0.8729
+    batch 90/93 | loss=0.3386 | acc=0.9091
+  train_loss=0.5335 train_acc=0.8589 | val_loss=0.5371 val_acc=0.8574 val_mIoU=0.3027 | lr=3.00e-04 | time=20.1s
+  ->  Best model (val_loss=0.5371)
+
+Epoch 27/200
+    batch 10/93 | loss=0.4232 | acc=0.8915
+    batch 20/93 | loss=0.4268 | acc=0.8878
+    batch 30/93 | loss=0.5519 | acc=0.8616
+    batch 40/93 | loss=0.4678 | acc=0.8741
+    batch 50/93 | loss=0.5161 | acc=0.8719
+    batch 60/93 | loss=0.4014 | acc=0.8983
+    batch 70/93 | loss=0.3269 | acc=0.9216
+    batch 80/93 | loss=0.4780 | acc=0.8772
+    batch 90/93 | loss=0.4216 | acc=0.8848
+  train_loss=0.5434 train_acc=0.8547 | val_loss=0.5538 val_acc=0.8505 val_mIoU=0.2973 | lr=3.00e-04 | time=20.4s
+
+Epoch 28/200
+    batch 10/93 | loss=0.4346 | acc=0.8906
+    batch 20/93 | loss=0.5173 | acc=0.8669
+    batch 30/93 | loss=0.5330 | acc=0.8612
+    batch 40/93 | loss=0.4133 | acc=0.8957
+    batch 50/93 | loss=0.6162 | acc=0.8249
+    batch 60/93 | loss=0.4533 | acc=0.8728
+    batch 70/93 | loss=0.3982 | acc=0.8888
+    batch 80/93 | loss=0.4317 | acc=0.8867
+    batch 90/93 | loss=0.4012 | acc=0.8958
+  train_loss=0.5196 train_acc=0.8599 | val_loss=0.5380 val_acc=0.8566 val_mIoU=0.2961 | lr=3.00e-04 | time=20.2s
+
+Epoch 29/200
+    batch 10/93 | loss=0.5144 | acc=0.8555
+    batch 20/93 | loss=0.4667 | acc=0.8782
+    batch 30/93 | loss=0.7581 | acc=0.7832
+    batch 40/93 | loss=0.5242 | acc=0.8585
+    batch 50/93 | loss=0.8373 | acc=0.7759
+    batch 60/93 | loss=0.5378 | acc=0.8531
+    batch 70/93 | loss=0.4139 | acc=0.8922
+    batch 80/93 | loss=0.4240 | acc=0.8827
+    batch 90/93 | loss=0.4645 | acc=0.8693
+  train_loss=0.5026 train_acc=0.8633 | val_loss=0.5150 val_acc=0.8610 val_mIoU=0.3055 | lr=3.00e-04 | time=20.2s
+  -> Best model (val_loss=0.5150)
+
+Epoch 30/200
+    batch 10/93 | loss=0.4184 | acc=0.8836
+    batch 20/93 | loss=0.4167 | acc=0.8829
+    batch 30/93 | loss=0.5087 | acc=0.8633
+    batch 40/93 | loss=0.4764 | acc=0.8679
+    batch 50/93 | loss=0.5734 | acc=0.8414
+    batch 60/93 | loss=0.8119 | acc=0.7676
+    batch 70/93 | loss=0.4087 | acc=0.8867
+    batch 80/93 | loss=0.4361 | acc=0.8904
+    batch 90/93 | loss=0.3237 | acc=0.9165
+  train_loss=0.4919 train_acc=0.8653 | val_loss=0.5087 val_acc=0.8597 val_mIoU=0.3081 | lr=3.00e-04 | time=20.3s
+  -> Best model (val_loss=0.5087)
+
+Epoch 31/200
+    batch 10/93 | loss=0.4394 | acc=0.8803
+    batch 20/93 | loss=0.6267 | acc=0.7930
+    batch 30/93 | loss=0.5983 | acc=0.8379
+    batch 40/93 | loss=0.4633 | acc=0.8692
+    batch 50/93 | loss=0.4350 | acc=0.8872
+    batch 60/93 | loss=0.3712 | acc=0.9032
+    batch 70/93 | loss=0.4768 | acc=0.8651
+    batch 80/93 | loss=0.3938 | acc=0.8937
+    batch 90/93 | loss=0.4661 | acc=0.8693
+  train_loss=0.4890 train_acc=0.8638 | val_loss=0.5027 val_acc=0.8598 val_mIoU=0.3027 | lr=3.00e-04 | time=20.1s
+  ->  Best model (val_loss=0.5027)
+
+Epoch 32/200
+    batch 10/93 | loss=0.4896 | acc=0.8572
+    batch 20/93 | loss=0.3246 | acc=0.9010
+    batch 30/93 | loss=0.3955 | acc=0.8940
+    batch 40/93 | loss=0.4481 | acc=0.8684
+    batch 50/93 | loss=0.7128 | acc=0.8023
+    batch 60/93 | loss=0.3678 | acc=0.8970
+    batch 70/93 | loss=0.5756 | acc=0.8233
+    batch 80/93 | loss=0.6090 | acc=0.8176
+    batch 90/93 | loss=0.3474 | acc=0.9107
+  train_loss=0.4810 train_acc=0.8657 | val_loss=0.5179 val_acc=0.8584 val_mIoU=0.3155 | lr=3.00e-04 | time=20.2s
+
+Epoch 33/200
+    batch 10/93 | loss=0.4191 | acc=0.8835
+    batch 20/93 | loss=0.3843 | acc=0.8796
+    batch 30/93 | loss=0.3936 | acc=0.8866
+    batch 40/93 | loss=0.4876 | acc=0.8756
+    batch 50/93 | loss=0.4629 | acc=0.8744
+    batch 60/93 | loss=0.3882 | acc=0.8977
+    batch 70/93 | loss=0.4171 | acc=0.8699
+    batch 80/93 | loss=0.4133 | acc=0.8884
+    batch 90/93 | loss=0.3833 | acc=0.8992
+  train_loss=0.4831 train_acc=0.8652 | val_loss=0.5126 val_acc=0.8601 val_mIoU=0.3115 | lr=3.00e-04 | time=20.6s
+
+Epoch 34/200
+    batch 10/93 | loss=0.4216 | acc=0.8715
+    batch 20/93 | loss=0.3183 | acc=0.9125
+    batch 30/93 | loss=0.4286 | acc=0.8833
+    batch 40/93 | loss=0.3996 | acc=0.8900
+    batch 50/93 | loss=0.5896 | acc=0.8286
+    batch 60/93 | loss=0.4021 | acc=0.8909
+    batch 70/93 | loss=0.4133 | acc=0.8791
+    batch 80/93 | loss=0.4720 | acc=0.8695
+    batch 90/93 | loss=0.3497 | acc=0.9071
+  train_loss=0.4664 train_acc=0.8704 | val_loss=0.4904 val_acc=0.8651 val_mIoU=0.3124 | lr=3.00e-04 | time=20.2s
+  ->  Best model (val_loss=0.4904)
+
+Epoch 35/200
+    batch 10/93 | loss=0.3853 | acc=0.8961
+    batch 20/93 | loss=0.4223 | acc=0.8793
+    batch 30/93 | loss=0.5227 | acc=0.8553
+    batch 40/93 | loss=0.6385 | acc=0.8109
+    batch 50/93 | loss=0.4319 | acc=0.8860
+    batch 60/93 | loss=0.5076 | acc=0.8593
+    batch 70/93 | loss=0.4800 | acc=0.8477
+    batch 80/93 | loss=0.4931 | acc=0.8592
+    batch 90/93 | loss=0.4494 | acc=0.8562
+  train_loss=0.4684 train_acc=0.8689 | val_loss=0.4940 val_acc=0.8660 val_mIoU=0.3310 | lr=3.00e-04 | time=20.0s
+
+Epoch 36/200
+    batch 10/93 | loss=0.5293 | acc=0.8613
+    batch 20/93 | loss=0.4387 | acc=0.8777
+    batch 30/93 | loss=0.5989 | acc=0.8212
+    batch 40/93 | loss=0.4960 | acc=0.8495
+    batch 50/93 | loss=0.5374 | acc=0.8449
+    batch 60/93 | loss=0.3249 | acc=0.9099
+    batch 70/93 | loss=0.3506 | acc=0.9055
+    batch 80/93 | loss=0.4133 | acc=0.8884
+    batch 90/93 | loss=0.4047 | acc=0.8856
+  train_loss=0.4530 train_acc=0.8729 | val_loss=0.4862 val_acc=0.8672 val_mIoU=0.3255 | lr=3.00e-04 | time=19.8s
+  ->  Best model (val_loss=0.4862)
+
+Epoch 37/200
+    batch 10/93 | loss=0.4214 | acc=0.9029
+    batch 20/93 | loss=0.3806 | acc=0.8914
+    batch 30/93 | loss=0.5395 | acc=0.8359
+    batch 40/93 | loss=0.6014 | acc=0.8157
+    batch 50/93 | loss=0.5898 | acc=0.8365
+    batch 60/93 | loss=0.3578 | acc=0.9000
+    batch 70/93 | loss=0.3494 | acc=0.9071
+    batch 80/93 | loss=0.3931 | acc=0.8955
+    batch 90/93 | loss=0.3613 | acc=0.8908
+  train_loss=0.4538 train_acc=0.8723 | val_loss=0.4555 val_acc=0.8734 val_mIoU=0.3397 | lr=3.00e-04 | time=19.8s
+  ->  Best model (val_loss=0.4555)
+
+Epoch 38/200
+    batch 10/93 | loss=0.3775 | acc=0.8819
+    batch 20/93 | loss=0.4954 | acc=0.8578
+    batch 30/93 | loss=0.4656 | acc=0.8714
+    batch 40/93 | loss=0.4849 | acc=0.8619
+    batch 50/93 | loss=0.5657 | acc=0.8414
+    batch 60/93 | loss=0.3964 | acc=0.8873
+    batch 70/93 | loss=0.3671 | acc=0.9011
+    batch 80/93 | loss=0.4119 | acc=0.8856
+    batch 90/93 | loss=0.3833 | acc=0.8864
+  train_loss=0.4553 train_acc=0.8721 | val_loss=0.4673 val_acc=0.8719 val_mIoU=0.3279 | lr=3.00e-04 | time=20.0s
+
+Epoch 39/200
+    batch 10/93 | loss=0.4049 | acc=0.8801
+    batch 20/93 | loss=0.3962 | acc=0.9030
+    batch 30/93 | loss=0.5421 | acc=0.8473
+    batch 40/93 | loss=0.4408 | acc=0.8683
+    batch 50/93 | loss=0.5185 | acc=0.8538
+    batch 60/93 | loss=0.3504 | acc=0.9016
+    batch 70/93 | loss=0.4564 | acc=0.8697
+    batch 80/93 | loss=0.4889 | acc=0.8620
+    batch 90/93 | loss=0.3206 | acc=0.9061
+  train_loss=0.4458 train_acc=0.8748 | val_loss=0.4867 val_acc=0.8674 val_mIoU=0.3328 | lr=3.00e-04 | time=20.1s
+
+Epoch 40/200
+    batch 10/93 | loss=0.4197 | acc=0.8817
+    batch 20/93 | loss=0.3630 | acc=0.8972
+    batch 30/93 | loss=0.3325 | acc=0.9098
+    batch 40/93 | loss=0.4312 | acc=0.8749
+    batch 50/93 | loss=0.6434 | acc=0.8064
+    batch 60/93 | loss=0.3607 | acc=0.9080
+    batch 70/93 | loss=0.3578 | acc=0.9016
+    batch 80/93 | loss=0.7624 | acc=0.8208
+    batch 90/93 | loss=0.3804 | acc=0.8832
+  train_loss=0.4339 train_acc=0.8782 | val_loss=0.4514 val_acc=0.8753 val_mIoU=0.3451 | lr=3.00e-04 | time=20.4s
+  ->  Best model (val_loss=0.4514)
+
+Epoch 41/200
+    batch 10/93 | loss=0.4232 | acc=0.8857
+    batch 20/93 | loss=0.3440 | acc=0.8970
+    batch 30/93 | loss=0.5451 | acc=0.8441
+    batch 40/93 | loss=0.3974 | acc=0.8855
+    batch 50/93 | loss=0.3925 | acc=0.8906
+    batch 60/93 | loss=0.3737 | acc=0.8902
+    batch 70/93 | loss=0.4023 | acc=0.8857
+    batch 80/93 | loss=0.4577 | acc=0.8624
+    batch 90/93 | loss=0.3408 | acc=0.9000
+  train_loss=0.4164 train_acc=0.8833 | val_loss=0.4496 val_acc=0.8769 val_mIoU=0.3421 | lr=3.00e-04 | time=20.0s
+  ->  Best model (val_loss=0.4496)
+
+Epoch 42/200
+    batch 10/93 | loss=0.4010 | acc=0.8889
+    batch 20/93 | loss=0.3013 | acc=0.9144
+    batch 30/93 | loss=0.5261 | acc=0.8499
+    batch 40/93 | loss=0.4846 | acc=0.8558
+    batch 50/93 | loss=0.4314 | acc=0.8727
+    batch 60/93 | loss=0.3996 | acc=0.8843
+    batch 70/93 | loss=0.2926 | acc=0.9211
+    batch 80/93 | loss=0.3742 | acc=0.8891
+    batch 90/93 | loss=0.3580 | acc=0.8933
+  train_loss=0.4077 train_acc=0.8851 | val_loss=0.4446 val_acc=0.8794 val_mIoU=0.3540 | lr=3.00e-04 | time=20.2s
+  ->  Best model (val_loss=0.4446)
+
+Epoch 43/200
+    batch 10/93 | loss=0.4054 | acc=0.8852
+    batch 20/93 | loss=0.4097 | acc=0.8891
+    batch 30/93 | loss=0.3978 | acc=0.8822
+    batch 40/93 | loss=0.3688 | acc=0.8958
+    batch 50/93 | loss=0.3613 | acc=0.9003
+    batch 60/93 | loss=0.3669 | acc=0.8935
+    batch 70/93 | loss=0.2971 | acc=0.9170
+    batch 80/93 | loss=0.3982 | acc=0.8811
+    batch 90/93 | loss=0.3266 | acc=0.9031
+  train_loss=0.4195 train_acc=0.8820 | val_loss=0.4340 val_acc=0.8807 val_mIoU=0.3650 | lr=3.00e-04 | time=19.9s
+  ->  Best model (val_loss=0.4340)
+
+Epoch 44/200
+    batch 10/93 | loss=0.4071 | acc=0.8844
+    batch 20/93 | loss=0.2726 | acc=0.9218
+    batch 30/93 | loss=0.5457 | acc=0.8486
+    batch 40/93 | loss=0.3668 | acc=0.8934
+    batch 50/93 | loss=0.4948 | acc=0.8569
+    batch 60/93 | loss=0.3448 | acc=0.9005
+    batch 70/93 | loss=0.7095 | acc=0.8100
+    batch 80/93 | loss=0.4078 | acc=0.8944
+    batch 90/93 | loss=0.3077 | acc=0.9176
+  train_loss=0.4169 train_acc=0.8827 | val_loss=0.4452 val_acc=0.8775 val_mIoU=0.3637 | lr=3.00e-04 | time=20.3s
+
+Epoch 45/200
+    batch 10/93 | loss=0.4245 | acc=0.8793
+    batch 20/93 | loss=0.3411 | acc=0.9098
+    batch 30/93 | loss=0.4102 | acc=0.8836
+    batch 40/93 | loss=0.3674 | acc=0.8929
+    batch 50/93 | loss=0.4830 | acc=0.8534
+    batch 60/93 | loss=0.5552 | acc=0.8541
+    batch 70/93 | loss=0.5240 | acc=0.8810
+    batch 80/93 | loss=0.4416 | acc=0.8705
+    batch 90/93 | loss=0.3377 | acc=0.9099
+  train_loss=0.4117 train_acc=0.8834 | val_loss=0.4456 val_acc=0.8778 val_mIoU=0.3653 | lr=3.00e-04 | time=20.4s
+
+Epoch 46/200
+    batch 10/93 | loss=0.3720 | acc=0.8957
+    batch 20/93 | loss=0.3413 | acc=0.9089
+    batch 30/93 | loss=0.4232 | acc=0.8793
+    batch 40/93 | loss=0.2923 | acc=0.9249
+    batch 50/93 | loss=0.4847 | acc=0.8605
+    batch 60/93 | loss=0.3192 | acc=0.9032
+    batch 70/93 | loss=0.4724 | acc=0.8704
+    batch 80/93 | loss=0.3445 | acc=0.9041
+    batch 90/93 | loss=0.3217 | acc=0.9062
+  train_loss=0.3974 train_acc=0.8881 | val_loss=0.4495 val_acc=0.8795 val_mIoU=0.3523 | lr=3.00e-04 | time=20.3s
+
+Epoch 47/200
+    batch 10/93 | loss=0.5229 | acc=0.8564
+    batch 20/93 | loss=0.2959 | acc=0.9149
+    batch 30/93 | loss=0.5145 | acc=0.8588
+    batch 40/93 | loss=0.3623 | acc=0.8974
+    batch 50/93 | loss=0.4486 | acc=0.8770
+    batch 60/93 | loss=0.3544 | acc=0.9019
+    batch 70/93 | loss=0.2606 | acc=0.9249
+    batch 80/93 | loss=0.3676 | acc=0.8992
+    batch 90/93 | loss=0.3789 | acc=0.8951
+  train_loss=0.4026 train_acc=0.8868 | val_loss=0.4304 val_acc=0.8814 val_mIoU=0.3647 | lr=3.00e-04 | time=20.3s
+  ->   Best model(val_loss=0.4304)
+
+Epoch 48/200
+    batch 10/93 | loss=0.3216 | acc=0.9154
+    batch 20/93 | loss=0.3878 | acc=0.8827
+    batch 30/93 | loss=0.3674 | acc=0.8901
+    batch 40/93 | loss=0.3798 | acc=0.8924
+    batch 50/93 | loss=0.3804 | acc=0.8928
+    batch 60/93 | loss=0.3520 | acc=0.9051
+    batch 70/93 | loss=0.3425 | acc=0.8986
+    batch 80/93 | loss=0.5442 | acc=0.8608
+    batch 90/93 | loss=0.3434 | acc=0.9037
+  train_loss=0.4025 train_acc=0.8870 | val_loss=0.4764 val_acc=0.8708 val_mIoU=0.3385 | lr=3.00e-04 | time=20.9s
+
+Epoch 49/200
+    batch 10/93 | loss=0.3712 | acc=0.8946
+    batch 20/93 | loss=0.3200 | acc=0.9027
+    batch 30/93 | loss=0.3950 | acc=0.8840
+    batch 40/93 | loss=0.4256 | acc=0.8849
+    batch 50/93 | loss=0.4292 | acc=0.8672
+    batch 60/93 | loss=0.3288 | acc=0.9053
+    batch 70/93 | loss=0.3163 | acc=0.9058
+    batch 80/93 | loss=0.3065 | acc=0.9161
+    batch 90/93 | loss=0.2979 | acc=0.9148
+  train_loss=0.3883 train_acc=0.8897 | val_loss=0.4321 val_acc=0.8830 val_mIoU=0.3720 | lr=3.00e-04 | time=20.2s
+
+Epoch 50/200
+    batch 10/93 | loss=0.3520 | acc=0.9023
+    batch 20/93 | loss=0.2604 | acc=0.9256
+    batch 30/93 | loss=0.6763 | acc=0.8427
+    batch 40/93 | loss=0.3138 | acc=0.9056
+    batch 50/93 | loss=0.4170 | acc=0.8836
+    batch 60/93 | loss=0.3338 | acc=0.9065
+    batch 70/93 | loss=0.3217 | acc=0.9060
+    batch 80/93 | loss=0.3598 | acc=0.9000
+    batch 90/93 | loss=0.3098 | acc=0.9139
+  train_loss=0.3732 train_acc=0.8940 | val_loss=0.4142 val_acc=0.8846 val_mIoU=0.3801 | lr=3.00e-04 | time=20.5s
+  ->  Best model (val_loss=0.4142)
+
+Epoch 51/200
+    batch 10/93 | loss=0.2881 | acc=0.9179
+    batch 20/93 | loss=0.3338 | acc=0.9020
+    batch 30/93 | loss=0.3939 | acc=0.8767
+    batch 40/93 | loss=0.5082 | acc=0.8537
+    batch 50/93 | loss=0.5278 | acc=0.8417
+    batch 60/93 | loss=0.5068 | acc=0.8530
+    batch 70/93 | loss=0.3272 | acc=0.9050
+    batch 80/93 | loss=0.4692 | acc=0.8661
+    batch 90/93 | loss=0.3109 | acc=0.9083
+  train_loss=0.3736 train_acc=0.8930 | val_loss=0.4397 val_acc=0.8787 val_mIoU=0.3680 | lr=3.00e-04 | time=20.1s
+
+Epoch 52/200
+    batch 10/93 | loss=0.3515 | acc=0.8995
+    batch 20/93 | loss=0.2915 | acc=0.9147
+    batch 30/93 | loss=0.2992 | acc=0.9205
+    batch 40/93 | loss=0.3513 | acc=0.9021
+    batch 50/93 | loss=0.4707 | acc=0.8636
+    batch 60/93 | loss=0.2419 | acc=0.9386
+    batch 70/93 | loss=0.2953 | acc=0.9204
+    batch 80/93 | loss=0.5673 | acc=0.8289
+    batch 90/93 | loss=0.2435 | acc=0.9304
+  train_loss=0.3752 train_acc=0.8934 | val_loss=0.4299 val_acc=0.8820 val_mIoU=0.3764 | lr=3.00e-04 | time=20.4s
+
+Epoch 53/200
+    batch 10/93 | loss=0.3686 | acc=0.8951
+    batch 20/93 | loss=0.4202 | acc=0.8836
+    batch 30/93 | loss=0.4819 | acc=0.8722
+    batch 40/93 | loss=0.3469 | acc=0.8948
+    batch 50/93 | loss=0.4626 | acc=0.8634
+    batch 60/93 | loss=0.2913 | acc=0.9148
+    batch 70/93 | loss=0.3772 | acc=0.8888
+    batch 80/93 | loss=0.3599 | acc=0.8963
+    batch 90/93 | loss=0.3169 | acc=0.9080
+  train_loss=0.3749 train_acc=0.8937 | val_loss=0.4315 val_acc=0.8828 val_mIoU=0.3693 | lr=3.00e-04 | time=20.6s
+
+Epoch 54/200
+    batch 10/93 | loss=0.3822 | acc=0.8944
+    batch 20/93 | loss=0.3357 | acc=0.9020
+    batch 30/93 | loss=0.3717 | acc=0.8897
+    batch 40/93 | loss=0.3992 | acc=0.8923
+    batch 50/93 | loss=0.3376 | acc=0.9072
+    batch 60/93 | loss=0.2125 | acc=0.9397
+    batch 70/93 | loss=0.3517 | acc=0.8972
+    batch 80/93 | loss=0.4016 | acc=0.8831
+    batch 90/93 | loss=0.3650 | acc=0.8956
+  train_loss=0.3757 train_acc=0.8924 | val_loss=0.4368 val_acc=0.8784 val_mIoU=0.3735 | lr=1.50e-04 | time=20.6s
+
+Epoch 55/200
+    batch 10/93 | loss=0.2525 | acc=0.9267
+    batch 20/93 | loss=0.2887 | acc=0.9114
+    batch 30/93 | loss=0.3622 | acc=0.8935
+    batch 40/93 | loss=0.3513 | acc=0.8951
+    batch 50/93 | loss=0.4142 | acc=0.8870
+    batch 60/93 | loss=0.3174 | acc=0.9002
+    batch 70/93 | loss=0.3745 | acc=0.8866
+    batch 80/93 | loss=0.4313 | acc=0.8697
+    batch 90/93 | loss=0.3437 | acc=0.8998
+  train_loss=0.3543 train_acc=0.8983 | val_loss=0.4017 val_acc=0.8880 val_mIoU=0.3895 | lr=1.50e-04 | time=20.1s
+  ->  Best model (val_loss=0.4017)
+
+Epoch 56/200
+    batch 10/93 | loss=0.3701 | acc=0.8901
+    batch 20/93 | loss=0.3116 | acc=0.9095
+    batch 30/93 | loss=0.4424 | acc=0.8697
+    batch 40/93 | loss=0.3970 | acc=0.8893
+    batch 50/93 | loss=0.3710 | acc=0.8895
+    batch 60/93 | loss=0.3682 | acc=0.8902
+    batch 70/93 | loss=0.3480 | acc=0.9010
+    batch 80/93 | loss=0.3066 | acc=0.9086
+    batch 90/93 | loss=0.2234 | acc=0.9333
+  train_loss=0.3433 train_acc=0.9004 | val_loss=0.4004 val_acc=0.8882 val_mIoU=0.3868 | lr=1.50e-04 | time=20.8s
+  ->  Best model (val_loss=0.4004)
+
+Epoch 57/200
+    batch 10/93 | loss=0.5674 | acc=0.8716
+    batch 20/93 | loss=0.3038 | acc=0.9102
+    batch 30/93 | loss=0.3304 | acc=0.8995
+    batch 40/93 | loss=0.4598 | acc=0.8706
+    batch 50/93 | loss=0.3627 | acc=0.8897
+    batch 60/93 | loss=0.3378 | acc=0.9044
+    batch 70/93 | loss=0.2604 | acc=0.9251
+    batch 80/93 | loss=0.3599 | acc=0.8906
+    batch 90/93 | loss=0.2383 | acc=0.9302
+  train_loss=0.3386 train_acc=0.9028 | val_loss=0.4029 val_acc=0.8900 val_mIoU=0.3900 | lr=1.50e-04 | time=20.0s
+
+Epoch 58/200
+    batch 10/93 | loss=0.2929 | acc=0.9126
+    batch 20/93 | loss=0.2626 | acc=0.9194
+    batch 30/93 | loss=0.3189 | acc=0.9072
+    batch 40/93 | loss=0.3476 | acc=0.8951
+    batch 50/93 | loss=0.2810 | acc=0.9153
+    batch 60/93 | loss=0.2507 | acc=0.9245
+    batch 70/93 | loss=0.3554 | acc=0.8932
+    batch 80/93 | loss=0.4338 | acc=0.8774
+    batch 90/93 | loss=0.2334 | acc=0.9328
+  train_loss=0.3352 train_acc=0.9037 | val_loss=0.3957 val_acc=0.8897 val_mIoU=0.3944 | lr=1.50e-04 | time=20.3s
+  ->  Best model (val_loss=0.3957)
+
+Epoch 59/200
+    batch 10/93 | loss=0.2842 | acc=0.9159
+    batch 20/93 | loss=0.2636 | acc=0.9256
+    batch 30/93 | loss=0.3233 | acc=0.9134
+    batch 40/93 | loss=0.3814 | acc=0.8844
+    batch 50/93 | loss=0.3451 | acc=0.8959
+    batch 60/93 | loss=0.2719 | acc=0.9185
+    batch 70/93 | loss=0.3856 | acc=0.8831
+    batch 80/93 | loss=0.2742 | acc=0.9232
+    batch 90/93 | loss=0.2535 | acc=0.9253
+  train_loss=0.3339 train_acc=0.9045 | val_loss=0.4068 val_acc=0.8896 val_mIoU=0.3931 | lr=1.50e-04 | time=20.1s
+
+Epoch 60/200
+    batch 10/93 | loss=0.2723 | acc=0.9237
+    batch 20/93 | loss=0.3309 | acc=0.9009
+    batch 30/93 | loss=0.3754 | acc=0.8947
+    batch 40/93 | loss=0.2535 | acc=0.9328
+    batch 50/93 | loss=0.6000 | acc=0.8269
+    batch 60/93 | loss=0.2330 | acc=0.9294
+    batch 70/93 | loss=0.3334 | acc=0.9109
+    batch 80/93 | loss=0.3842 | acc=0.8846
+    batch 90/93 | loss=0.3068 | acc=0.9065
+  train_loss=0.3270 train_acc=0.9063 | val_loss=0.4025 val_acc=0.8893 val_mIoU=0.3963 | lr=1.50e-04 | time=20.1s
+
+Epoch 61/200
+    batch 10/93 | loss=0.2656 | acc=0.9213
+    batch 20/93 | loss=0.2724 | acc=0.9195
+    batch 30/93 | loss=0.5193 | acc=0.8417
+    batch 40/93 | loss=0.2888 | acc=0.9117
+    batch 50/93 | loss=0.3699 | acc=0.8921
+    batch 60/93 | loss=0.2875 | acc=0.9145
+    batch 70/93 | loss=0.2469 | acc=0.9240
+    batch 80/93 | loss=0.5244 | acc=0.8601
+    batch 90/93 | loss=0.2460 | acc=0.9253
+  train_loss=0.3259 train_acc=0.9059 | val_loss=0.3998 val_acc=0.8892 val_mIoU=0.3931 | lr=1.50e-04 | time=20.2s
+
+Epoch 62/200
+    batch 10/93 | loss=0.3824 | acc=0.8971
+    batch 20/93 | loss=0.2385 | acc=0.9364
+    batch 30/93 | loss=0.3885 | acc=0.8830
+    batch 40/93 | loss=0.3089 | acc=0.9082
+    batch 50/93 | loss=0.3800 | acc=0.8938
+    batch 60/93 | loss=0.2373 | acc=0.9277
+    batch 70/93 | loss=0.3263 | acc=0.9060
+    batch 80/93 | loss=0.2876 | acc=0.9148
+    batch 90/93 | loss=0.2443 | acc=0.9338
+  train_loss=0.3247 train_acc=0.9059 | val_loss=0.3919 val_acc=0.8910 val_mIoU=0.3973 | lr=1.50e-04 | time=20.1s
+  ->  Best model (val_loss=0.3919)
+
+Epoch 63/200
+    batch 10/93 | loss=0.2780 | acc=0.9176
+    batch 20/93 | loss=0.3113 | acc=0.9082
+    batch 30/93 | loss=0.3127 | acc=0.9068
+    batch 40/93 | loss=0.2842 | acc=0.9150
+    batch 50/93 | loss=0.3877 | acc=0.8782
+    batch 60/93 | loss=0.3811 | acc=0.8825
+    batch 70/93 | loss=0.2916 | acc=0.9174
+    batch 80/93 | loss=0.3399 | acc=0.8979
+    batch 90/93 | loss=0.2165 | acc=0.9349
+  train_loss=0.3140 train_acc=0.9088 | val_loss=0.3958 val_acc=0.8912 val_mIoU=0.3942 | lr=1.50e-04 | time=20.4s
+
+Epoch 64/200
+    batch 10/93 | loss=0.2669 | acc=0.9191
+    batch 20/93 | loss=0.2581 | acc=0.9271
+    batch 30/93 | loss=0.2824 | acc=0.9173
+    batch 40/93 | loss=0.3807 | acc=0.8890
+    batch 50/93 | loss=0.3806 | acc=0.8870
+    batch 60/93 | loss=0.2897 | acc=0.9168
+    batch 70/93 | loss=0.2585 | acc=0.9287
+    batch 80/93 | loss=0.5312 | acc=0.8464
+    batch 90/93 | loss=0.1864 | acc=0.9536
+  train_loss=0.3129 train_acc=0.9091 | val_loss=0.3904 val_acc=0.8922 val_mIoU=0.4010 | lr=1.50e-04 | time=19.8s
+  ->  Best model (val_loss=0.3904)
+
+Epoch 65/200
+    batch 10/93 | loss=0.2156 | acc=0.9355
+    batch 20/93 | loss=0.2665 | acc=0.9198
+    batch 30/93 | loss=0.3307 | acc=0.9053
+    batch 40/93 | loss=0.2639 | acc=0.9212
+    batch 50/93 | loss=0.4194 | acc=0.8779
+    batch 60/93 | loss=0.2507 | acc=0.9307
+    batch 70/93 | loss=0.2007 | acc=0.9414
+    batch 80/93 | loss=0.3273 | acc=0.9019
+    batch 90/93 | loss=0.2207 | acc=0.9347
+  train_loss=0.3094 train_acc=0.9094 | val_loss=0.3934 val_acc=0.8910 val_mIoU=0.3987 | lr=1.50e-04 | time=20.1s
+
+Epoch 66/200
+    batch 10/93 | loss=0.2546 | acc=0.9243
+    batch 20/93 | loss=0.2661 | acc=0.9149
+    batch 30/93 | loss=0.3640 | acc=0.8928
+    batch 40/93 | loss=0.2807 | acc=0.9214
+    batch 50/93 | loss=0.3790 | acc=0.8846
+    batch 60/93 | loss=0.2554 | acc=0.9221
+    batch 70/93 | loss=0.2716 | acc=0.9305
+    batch 80/93 | loss=0.3093 | acc=0.9081
+    batch 90/93 | loss=0.2739 | acc=0.9238
+  train_loss=0.3082 train_acc=0.9100 | val_loss=0.3994 val_acc=0.8907 val_mIoU=0.4015 | lr=1.50e-04 | time=20.1s
+
+Epoch 67/200
+    batch 10/93 | loss=0.2321 | acc=0.9347
+    batch 20/93 | loss=0.2444 | acc=0.9247
+    batch 30/93 | loss=0.4450 | acc=0.8886
+    batch 40/93 | loss=0.2908 | acc=0.9175
+    batch 50/93 | loss=0.4386 | acc=0.8674
+    batch 60/93 | loss=0.2514 | acc=0.9258
+    batch 70/93 | loss=0.2117 | acc=0.9409
+    batch 80/93 | loss=0.2677 | acc=0.9267
+    batch 90/93 | loss=0.2667 | acc=0.9204
+  train_loss=0.3202 train_acc=0.9073 | val_loss=0.3895 val_acc=0.8921 val_mIoU=0.4082 | lr=1.50e-04 | time=20.1s
+  ->  Best model (val_loss=0.3895)
+
+Epoch 68/200
+    batch 10/93 | loss=0.3652 | acc=0.8919
+    batch 20/93 | loss=0.2507 | acc=0.9282
+    batch 30/93 | loss=0.3030 | acc=0.9156
+    batch 40/93 | loss=0.3254 | acc=0.8983
+    batch 50/93 | loss=0.4238 | acc=0.8673
+    batch 60/93 | loss=0.2323 | acc=0.9356
+    batch 70/93 | loss=0.2886 | acc=0.9106
+    batch 80/93 | loss=0.2740 | acc=0.9210
+    batch 90/93 | loss=0.2333 | acc=0.9312
+  train_loss=0.3231 train_acc=0.9069 | val_loss=0.3966 val_acc=0.8911 val_mIoU=0.4023 | lr=1.50e-04 | time=19.9s
+
+Epoch 69/200
+    batch 10/93 | loss=0.4158 | acc=0.8839
+    batch 20/93 | loss=0.2416 | acc=0.9249
+    batch 30/93 | loss=0.2598 | acc=0.9224
+    batch 40/93 | loss=0.3022 | acc=0.9089
+    batch 50/93 | loss=0.4804 | acc=0.8537
+    batch 60/93 | loss=0.2757 | acc=0.9181
+    batch 70/93 | loss=0.2257 | acc=0.9342
+    batch 80/93 | loss=0.4084 | acc=0.8860
+    batch 90/93 | loss=0.2079 | acc=0.9378
+  train_loss=0.3163 train_acc=0.9078 | val_loss=0.4021 val_acc=0.8893 val_mIoU=0.3960 | lr=1.50e-04 | time=20.1s
+
+Epoch 70/200
+    batch 10/93 | loss=0.1964 | acc=0.9379
+    batch 20/93 | loss=0.2677 | acc=0.9162
+    batch 30/93 | loss=0.3803 | acc=0.8961
+    batch 40/93 | loss=0.2517 | acc=0.9269
+    batch 50/93 | loss=0.2814 | acc=0.9164
+    batch 60/93 | loss=0.2193 | acc=0.9351
+    batch 70/93 | loss=0.2519 | acc=0.9257
+    batch 80/93 | loss=0.3515 | acc=0.8998
+    batch 90/93 | loss=0.2517 | acc=0.9210
+  train_loss=0.2996 train_acc=0.9119 | val_loss=0.3896 val_acc=0.8927 val_mIoU=0.4094 | lr=1.50e-04 | time=20.2s
+
+Epoch 71/200
+    batch 10/93 | loss=0.2431 | acc=0.9259
+    batch 20/93 | loss=0.3861 | acc=0.8802
+    batch 30/93 | loss=0.3475 | acc=0.9036
+    batch 40/93 | loss=0.4294 | acc=0.8758
+    batch 50/93 | loss=0.3216 | acc=0.9031
+    batch 60/93 | loss=0.2095 | acc=0.9392
+    batch 70/93 | loss=0.3770 | acc=0.8874
+    batch 80/93 | loss=0.4045 | acc=0.8745
+    batch 90/93 | loss=0.2693 | acc=0.9234
+  train_loss=0.3003 train_acc=0.9114 | val_loss=0.3892 val_acc=0.8921 val_mIoU=0.4130 | lr=1.50e-04 | time=20.5s
+  ->  Best model (val_loss=0.3892)
+
+Epoch 72/200
+    batch 10/93 | loss=0.2647 | acc=0.9198
+    batch 20/93 | loss=0.2057 | acc=0.9374
+    batch 30/93 | loss=0.3104 | acc=0.9037
+    batch 40/93 | loss=0.2968 | acc=0.9188
+    batch 50/93 | loss=0.3301 | acc=0.9059
+    batch 60/93 | loss=0.2826 | acc=0.9110
+    batch 70/93 | loss=0.1960 | acc=0.9432
+    batch 80/93 | loss=0.3136 | acc=0.9035
+    batch 90/93 | loss=0.2723 | acc=0.9149
+  train_loss=0.3001 train_acc=0.9115 | val_loss=0.3842 val_acc=0.8922 val_mIoU=0.4108 | lr=1.50e-04 | time=20.3s
+  -> Best model (val_loss=0.3842)
+
+Epoch 73/200
+    batch 10/93 | loss=0.3240 | acc=0.9023
+    batch 20/93 | loss=0.2360 | acc=0.9318
+    batch 30/93 | loss=0.2959 | acc=0.9151
+    batch 40/93 | loss=0.4631 | acc=0.8611
+    batch 50/93 | loss=0.3154 | acc=0.9053
+    batch 60/93 | loss=0.4459 | acc=0.8778
+    batch 70/93 | loss=0.1532 | acc=0.9543
+    batch 80/93 | loss=0.3331 | acc=0.8975
+    batch 90/93 | loss=0.2613 | acc=0.9198
+  train_loss=0.2970 train_acc=0.9118 | val_loss=0.3860 val_acc=0.8927 val_mIoU=0.4050 | lr=1.50e-04 | time=20.2s
+
+Epoch 74/200
+    batch 10/93 | loss=0.3067 | acc=0.9074
+    batch 20/93 | loss=0.3722 | acc=0.8718
+    batch 30/93 | loss=0.3130 | acc=0.9073
+    batch 40/93 | loss=0.2952 | acc=0.9145
+    batch 50/93 | loss=0.3294 | acc=0.9054
+    batch 60/93 | loss=0.2684 | acc=0.9210
+    batch 70/93 | loss=0.2731 | acc=0.9219
+    batch 80/93 | loss=0.3726 | acc=0.8862
+    batch 90/93 | loss=0.1966 | acc=0.9460
+  train_loss=0.2952 train_acc=0.9118 | val_loss=0.3900 val_acc=0.8918 val_mIoU=0.4139 | lr=1.50e-04 | time=20.3s
+
+Epoch 75/200
+    batch 10/93 | loss=0.1942 | acc=0.9438
+    batch 20/93 | loss=0.2597 | acc=0.9209
+    batch 30/93 | loss=0.3595 | acc=0.8892
+    batch 40/93 | loss=0.2104 | acc=0.9371
+    batch 50/93 | loss=0.3659 | acc=0.8920
+    batch 60/93 | loss=0.3039 | acc=0.9080
+    batch 70/93 | loss=0.2362 | acc=0.9283
+    batch 80/93 | loss=0.3263 | acc=0.8988
+    batch 90/93 | loss=0.2288 | acc=0.9388
+  train_loss=0.2910 train_acc=0.9133 | val_loss=0.3812 val_acc=0.8930 val_mIoU=0.4038 | lr=1.50e-04 | time=20.7s
+  ->  Best model (val_loss=0.3812)
+
+Epoch 76/200
+    batch 10/93 | loss=0.2789 | acc=0.9227
+    batch 20/93 | loss=0.3235 | acc=0.9014
+    batch 30/93 | loss=0.2304 | acc=0.9351
+    batch 40/93 | loss=0.2375 | acc=0.9284
+    batch 50/93 | loss=0.4195 | acc=0.8824
+    batch 60/93 | loss=0.2411 | acc=0.9264
+    batch 70/93 | loss=0.2395 | acc=0.9250
+    batch 80/93 | loss=0.3300 | acc=0.8972
+    batch 90/93 | loss=0.1883 | acc=0.9459
+  train_loss=0.2983 train_acc=0.9113 | val_loss=0.3841 val_acc=0.8927 val_mIoU=0.4132 | lr=1.50e-04 | time=20.7s
+
+Epoch 77/200
+    batch 10/93 | loss=0.2360 | acc=0.9266
+    batch 20/93 | loss=0.1883 | acc=0.9457
+    batch 30/93 | loss=0.2783 | acc=0.9133
+    batch 40/93 | loss=0.2813 | acc=0.9129
+    batch 50/93 | loss=0.3194 | acc=0.9023
+    batch 60/93 | loss=0.2275 | acc=0.9308
+    batch 70/93 | loss=0.4131 | acc=0.8799
+    batch 80/93 | loss=0.3101 | acc=0.9050
+    batch 90/93 | loss=0.2394 | acc=0.9339
+  train_loss=0.2887 train_acc=0.9139 | val_loss=0.3785 val_acc=0.8952 val_mIoU=0.4141 | lr=1.50e-04 | time=20.2s
+  ->  Best model (val_loss=0.3785)
+
+Epoch 78/200
+    batch 10/93 | loss=0.2735 | acc=0.9191
+    batch 20/93 | loss=0.2313 | acc=0.9292
+    batch 30/93 | loss=0.2806 | acc=0.9153
+    batch 40/93 | loss=0.2608 | acc=0.9188
+    batch 50/93 | loss=0.3870 | acc=0.8833
+    batch 60/93 | loss=0.2331 | acc=0.9283
+    batch 70/93 | loss=0.2772 | acc=0.9126
+    batch 80/93 | loss=0.2929 | acc=0.9142
+    batch 90/93 | loss=0.3585 | acc=0.9057
+  train_loss=0.2837 train_acc=0.9149 | val_loss=0.3772 val_acc=0.8954 val_mIoU=0.4140 | lr=1.50e-04 | time=20.5s
+  ->  Best model  (val_loss=0.3772)
+
+Epoch 79/200
+    batch 10/93 | loss=0.2390 | acc=0.9251
+    batch 20/93 | loss=0.3107 | acc=0.9105
+    batch 30/93 | loss=0.3840 | acc=0.8885
+    batch 40/93 | loss=0.2424 | acc=0.9231
+    batch 50/93 | loss=0.2889 | acc=0.9116
+    batch 60/93 | loss=0.2233 | acc=0.9283
+    batch 70/93 | loss=0.2500 | acc=0.9268
+    batch 80/93 | loss=0.3763 | acc=0.8877
+    batch 90/93 | loss=0.1957 | acc=0.9412
+  train_loss=0.2805 train_acc=0.9157 | val_loss=0.3703 val_acc=0.8957 val_mIoU=0.4216 | lr=1.50e-04 | time=20.5s
+  ->  Best model (val_loss=0.3703)
+
+Epoch 80/200
+    batch 10/93 | loss=0.2789 | acc=0.9151
+    batch 20/93 | loss=0.3537 | acc=0.8804
+    batch 30/93 | loss=0.3327 | acc=0.9023
+    batch 40/93 | loss=0.2677 | acc=0.9175
+    batch 50/93 | loss=0.3572 | acc=0.8934
+    batch 60/93 | loss=0.3126 | acc=0.9067
+    batch 70/93 | loss=0.2193 | acc=0.9325
+    batch 80/93 | loss=0.2786 | acc=0.9131
+    batch 90/93 | loss=0.2248 | acc=0.9291
+  train_loss=0.2840 train_acc=0.9151 | val_loss=0.3849 val_acc=0.8942 val_mIoU=0.4069 | lr=1.50e-04 | time=20.3s
+
+Epoch 81/200
+    batch 10/93 | loss=0.2066 | acc=0.9346
+    batch 20/93 | loss=0.2514 | acc=0.9278
+    batch 30/93 | loss=0.3344 | acc=0.9051
+    batch 40/93 | loss=0.3284 | acc=0.8995
+    batch 50/93 | loss=0.3206 | acc=0.9029
+    batch 60/93 | loss=0.2648 | acc=0.9155
+    batch 70/93 | loss=0.1945 | acc=0.9411
+    batch 80/93 | loss=0.2640 | acc=0.9235
+    batch 90/93 | loss=0.1625 | acc=0.9517
+  train_loss=0.2804 train_acc=0.9154 | val_loss=0.3729 val_acc=0.8956 val_mIoU=0.4193 | lr=1.50e-04 | time=20.2s
+
+Epoch 82/200
+    batch 10/93 | loss=0.2793 | acc=0.9121
+    batch 20/93 | loss=0.1772 | acc=0.9476
+    batch 30/93 | loss=0.3310 | acc=0.8994
+    batch 40/93 | loss=0.2309 | acc=0.9296
+    batch 50/93 | loss=0.2561 | acc=0.9213
+    batch 60/93 | loss=0.2374 | acc=0.9342
+    batch 70/93 | loss=0.2324 | acc=0.9302
+    batch 80/93 | loss=0.3282 | acc=0.9015
+    batch 90/93 | loss=0.2259 | acc=0.9341
+  train_loss=0.2803 train_acc=0.9155 | val_loss=0.3768 val_acc=0.8938 val_mIoU=0.4209 | lr=1.50e-04 | time=20.3s
+
+Epoch 83/200
+    batch 10/93 | loss=0.2285 | acc=0.9302
+    batch 20/93 | loss=0.2763 | acc=0.9118
+    batch 30/93 | loss=0.4100 | acc=0.8787
+    batch 40/93 | loss=0.1910 | acc=0.9421
+    batch 50/93 | loss=0.3077 | acc=0.9120
+    batch 60/93 | loss=0.2501 | acc=0.9204
+    batch 70/93 | loss=0.1968 | acc=0.9409
+    batch 80/93 | loss=0.2491 | acc=0.9230
+    batch 90/93 | loss=0.2413 | acc=0.9276
+  train_loss=0.2791 train_acc=0.9154 | val_loss=0.3736 val_acc=0.8966 val_mIoU=0.4214 | lr=7.50e-05 | time=20.5s
+
+Epoch 84/200
+    batch 10/93 | loss=0.3021 | acc=0.9084
+    batch 20/93 | loss=0.2326 | acc=0.9308
+    batch 30/93 | loss=0.4114 | acc=0.8742
+    batch 40/93 | loss=0.2890 | acc=0.9136
+    batch 50/93 | loss=0.3505 | acc=0.8943
+    batch 60/93 | loss=0.2716 | acc=0.9138
+    batch 70/93 | loss=0.3102 | acc=0.9000
+    batch 80/93 | loss=0.2853 | acc=0.9170
+    batch 90/93 | loss=0.1723 | acc=0.9531
+  train_loss=0.2743 train_acc=0.9173 | val_loss=0.3700 val_acc=0.8963 val_mIoU=0.4217 | lr=7.50e-05 | time=20.0s
+  ->  Best model (val_loss=0.3700)
+
+Epoch 85/200
+    batch 10/93 | loss=0.2421 | acc=0.9293
+    batch 20/93 | loss=0.2142 | acc=0.9364
+    batch 30/93 | loss=0.2646 | acc=0.9172
+    batch 40/93 | loss=0.2510 | acc=0.9226
+    batch 50/93 | loss=0.3425 | acc=0.9008
+    batch 60/93 | loss=0.2256 | acc=0.9305
+    batch 70/93 | loss=0.2968 | acc=0.9105
+    batch 80/93 | loss=0.2493 | acc=0.9268
+    batch 90/93 | loss=0.1805 | acc=0.9452
+  train_loss=0.2726 train_acc=0.9177 | val_loss=0.3730 val_acc=0.8954 val_mIoU=0.4223 | lr=7.50e-05 | time=20.4s
+
+Epoch 86/200
+    batch 10/93 | loss=0.1864 | acc=0.9440
+    batch 20/93 | loss=0.1999 | acc=0.9385
+    batch 30/93 | loss=0.2924 | acc=0.9127
+    batch 40/93 | loss=0.3660 | acc=0.8874
+    batch 50/93 | loss=0.2866 | acc=0.9196
+    batch 60/93 | loss=0.1727 | acc=0.9470
+    batch 70/93 | loss=0.2569 | acc=0.9145
+    batch 80/93 | loss=0.3263 | acc=0.8980
+    batch 90/93 | loss=0.2381 | acc=0.9236
+  train_loss=0.2655 train_acc=0.9193 | val_loss=0.3659 val_acc=0.8961 val_mIoU=0.4250 | lr=7.50e-05 | time=20.4s
+  ->   Best model (val_loss=0.3659)
+
+Epoch 87/200
+    batch 10/93 | loss=0.4939 | acc=0.8727
+    batch 20/93 | loss=0.3002 | acc=0.9094
+    batch 30/93 | loss=0.2908 | acc=0.9093
+    batch 40/93 | loss=0.2999 | acc=0.9086
+    batch 50/93 | loss=0.5166 | acc=0.8631
+    batch 60/93 | loss=0.3099 | acc=0.9079
+    batch 70/93 | loss=0.2065 | acc=0.9388
+    batch 80/93 | loss=0.2591 | acc=0.9219
+    batch 90/93 | loss=0.2266 | acc=0.9297
+  train_loss=0.2657 train_acc=0.9193 | val_loss=0.3647 val_acc=0.8961 val_mIoU=0.4235 | lr=7.50e-05 | time=20.4s
+  ->  Best model  (val_loss=0.3647)
+
+Epoch 88/200
+    batch 10/93 | loss=0.2730 | acc=0.9154
+    batch 20/93 | loss=0.2809 | acc=0.9236
+    batch 30/93 | loss=0.2514 | acc=0.9238
+    batch 40/93 | loss=0.2183 | acc=0.9344
+    batch 50/93 | loss=0.3449 | acc=0.8992
+    batch 60/93 | loss=0.2409 | acc=0.9213
+    batch 70/93 | loss=0.2694 | acc=0.9141
+    batch 80/93 | loss=0.2740 | acc=0.9138
+    batch 90/93 | loss=0.2498 | acc=0.9176
+  train_loss=0.2639 train_acc=0.9196 | val_loss=0.3689 val_acc=0.8963 val_mIoU=0.4219 | lr=7.50e-05 | time=20.1s
+
+Epoch 89/200
+    batch 10/93 | loss=0.2206 | acc=0.9325
+    batch 20/93 | loss=0.2225 | acc=0.9315
+    batch 30/93 | loss=0.3301 | acc=0.8969
+    batch 40/93 | loss=0.2157 | acc=0.9366
+    batch 50/93 | loss=0.3939 | acc=0.8795
+    batch 60/93 | loss=0.2037 | acc=0.9377
+    batch 70/93 | loss=0.2757 | acc=0.9183
+    batch 80/93 | loss=0.2790 | acc=0.9141
+    batch 90/93 | loss=0.1805 | acc=0.9436
+  train_loss=0.2626 train_acc=0.9200 | val_loss=0.3730 val_acc=0.8962 val_mIoU=0.4218 | lr=7.50e-05 | time=20.0s
+
+Epoch 90/200
+    batch 10/93 | loss=0.2395 | acc=0.9298
+    batch 20/93 | loss=0.1994 | acc=0.9371
+    batch 30/93 | loss=0.3114 | acc=0.9068
+    batch 40/93 | loss=0.2672 | acc=0.9177
+    batch 50/93 | loss=0.2840 | acc=0.9078
+    batch 60/93 | loss=0.2442 | acc=0.9239
+    batch 70/93 | loss=0.2493 | acc=0.9231
+    batch 80/93 | loss=0.3055 | acc=0.9097
+    batch 90/93 | loss=0.2159 | acc=0.9308
+  train_loss=0.2645 train_acc=0.9195 | val_loss=0.3701 val_acc=0.8971 val_mIoU=0.4256 | lr=7.50e-05 | time=20.0s
+
+Epoch 91/200
+    batch 10/93 | loss=0.1973 | acc=0.9389
+    batch 20/93 | loss=0.1771 | acc=0.9469
+    batch 30/93 | loss=0.4004 | acc=0.8874
+    batch 40/93 | loss=0.1768 | acc=0.9458
+    batch 50/93 | loss=0.3511 | acc=0.9000
+    batch 60/93 | loss=0.1910 | acc=0.9392
+    batch 70/93 | loss=0.2501 | acc=0.9215
+    batch 80/93 | loss=0.2468 | acc=0.9286
+    batch 90/93 | loss=0.2026 | acc=0.9385
+  train_loss=0.2621 train_acc=0.9203 | val_loss=0.3751 val_acc=0.8960 val_mIoU=0.4211 | lr=3.75e-05 | time=19.8s
+
+Epoch 92/200
+    batch 10/93 | loss=0.2658 | acc=0.9195
+    batch 20/93 | loss=0.2390 | acc=0.9194
+    batch 30/93 | loss=0.3010 | acc=0.9074
+    batch 40/93 | loss=0.2166 | acc=0.9353
+    batch 50/93 | loss=0.2750 | acc=0.9163
+    batch 60/93 | loss=0.1976 | acc=0.9355
+    batch 70/93 | loss=0.2235 | acc=0.9294
+    batch 80/93 | loss=0.2809 | acc=0.9218
+    batch 90/93 | loss=0.1815 | acc=0.9491
+  train_loss=0.2591 train_acc=0.9212 | val_loss=0.3662 val_acc=0.8972 val_mIoU=0.4265 | lr=3.75e-05 | time=20.2s
+
+Epoch 93/200
+    batch 10/93 | loss=0.2454 | acc=0.9206
+    batch 20/93 | loss=0.2142 | acc=0.9318
+    batch 30/93 | loss=0.2855 | acc=0.9116
+    batch 40/93 | loss=0.2664 | acc=0.9165
+    batch 50/93 | loss=0.2611 | acc=0.9183
+    batch 60/93 | loss=0.2133 | acc=0.9389
+    batch 70/93 | loss=0.2948 | acc=0.9049
+    batch 80/93 | loss=0.2870 | acc=0.9100
+    batch 90/93 | loss=0.2207 | acc=0.9333
+  train_loss=0.2591 train_acc=0.9211 | val_loss=0.3734 val_acc=0.8963 val_mIoU=0.4237 | lr=3.75e-05 | time=19.9s
+
+Epoch 94/200
+    batch 10/93 | loss=0.2358 | acc=0.9263
+    batch 20/93 | loss=0.1824 | acc=0.9404
+    batch 30/93 | loss=0.3438 | acc=0.8913
+    batch 40/93 | loss=0.2136 | acc=0.9359
+    batch 50/93 | loss=0.3128 | acc=0.9032
+    batch 60/93 | loss=0.2643 | acc=0.9156
+    batch 70/93 | loss=0.1826 | acc=0.9451
+    batch 80/93 | loss=0.3065 | acc=0.9071
+    batch 90/93 | loss=0.1650 | acc=0.9493
+  train_loss=0.2555 train_acc=0.9221 | val_loss=0.3696 val_acc=0.8968 val_mIoU=0.4260 | lr=3.75e-05 | time=20.2s

@@ -1,0 +1,272 @@
+Epoch 1/200 | train_loss=0.8632 train_acc=0.6141 | val_loss=0.7837 val_acc=0.7749 val_mIoU=0.1946 | lr=1.00e-04 | time=80.8s
+  -> Saved best model so far (val_loss=0.7837)
+                                                                                                        
+Epoch 2/200 | train_loss=0.7712 train_acc=0.7686 | val_loss=0.7352 val_acc=0.8057 val_mIoU=0.2432 | lr=1.00e-04 | time=81.4s
+  -> Saved best model so far (val_loss=0.7352)
+                                                                                                        
+Epoch 3/200 | train_loss=0.7021 train_acc=0.7987 | val_loss=0.6788 val_acc=0.8196 val_mIoU=0.2878 | lr=1.00e-04 | time=82.1s
+  -> Saved best model so far (val_loss=0.6788)
+                                                                                                        
+Epoch 4/200 | train_loss=0.6337 train_acc=0.8246 | val_loss=0.6360 val_acc=0.8366 val_mIoU=0.3168 | lr=1.00e-04 | time=82.2s
+  -> Saved best model so far (val_loss=0.6360)
+                                                                                                        
+Epoch 5/200 | train_loss=0.5894 train_acc=0.8395 | val_loss=0.6029 val_acc=0.8539 val_mIoU=0.3411 | lr=1.00e-04 | time=81.7s
+  -> Saved best model so far (val_loss=0.6029)
+                                                                                                        
+Epoch 6/200 | train_loss=0.5548 train_acc=0.8500 | val_loss=0.5798 val_acc=0.8593 val_mIoU=0.3576 | lr=1.00e-04 | time=82.4s
+  -> Saved best model so far (val_loss=0.5798)
+                                                                                                        
+Epoch 7/200 | train_loss=0.5299 train_acc=0.8580 | val_loss=0.5595 val_acc=0.8662 val_mIoU=0.3734 | lr=1.00e-04 | time=81.8s
+  -> Saved best model so far (val_loss=0.5595)
+                                                                                                        
+Epoch 8/200 | train_loss=0.5124 train_acc=0.8653 | val_loss=0.5560 val_acc=0.8679 val_mIoU=0.3753 | lr=1.00e-04 | time=82.5s
+  -> Saved best model so far (val_loss=0.5560)
+                                                                                                        
+Epoch 9/200 | train_loss=0.4894 train_acc=0.8669 | val_loss=0.5442 val_acc=0.8695 val_mIoU=0.3836 | lr=1.00e-04 | time=82.2s
+  -> Saved best model so far (val_loss=0.5442)
+                                                                                                         
+Epoch 10/200 | train_loss=0.4733 train_acc=0.8721 | val_loss=0.5299 val_acc=0.8739 val_mIoU=0.3944 | lr=1.00e-04 | time=82.0s
+  -> Saved best model so far (val_loss=0.5299)
+                                                                                                         
+Epoch 11/200 | train_loss=0.4536 train_acc=0.8780 | val_loss=0.5288 val_acc=0.8765 val_mIoU=0.3960 | lr=1.00e-04 | time=82.1s
+  -> Saved best model so far (val_loss=0.5288)
+                                                                                                         
+Epoch 12/200 | train_loss=0.4481 train_acc=0.8793 | val_loss=0.5201 val_acc=0.8793 val_mIoU=0.4033 | lr=1.00e-04 | time=82.2s
+  -> Saved best model so far (val_loss=0.5201)
+                                                                                                         
+Epoch 13/200 | train_loss=0.4380 train_acc=0.8844 | val_loss=0.5139 val_acc=0.8796 val_mIoU=0.4078 | lr=1.00e-04 | time=82.2s
+  -> Saved best model so far (val_loss=0.5139)
+                                                                                                         
+Epoch 14/200 | train_loss=0.4342 train_acc=0.8829 | val_loss=0.5104 val_acc=0.8808 val_mIoU=0.4100 | lr=1.00e-04 | time=81.9s
+  -> Saved best model so far (val_loss=0.5104)
+                                                                                                         
+Epoch 15/200 | train_loss=0.4286 train_acc=0.8875 | val_loss=0.5032 val_acc=0.8816 val_mIoU=0.4172 | lr=1.00e-04 | time=82.4s
+  -> Saved best model so far (val_loss=0.5032)
+                                                                                                         
+Epoch 16/200 | train_loss=0.4253 train_acc=0.8890 | val_loss=0.4970 val_acc=0.8813 val_mIoU=0.4228 | lr=1.00e-04 | time=82.0s
+  -> Saved best model so far (val_loss=0.4970)
+                                                                                                         
+Epoch 17/200 | train_loss=0.4010 train_acc=0.8905 | val_loss=0.4989 val_acc=0.8824 val_mIoU=0.4205 | lr=1.00e-04 | time=82.0s
+                                                                                                         
+Epoch 18/200 | train_loss=0.3907 train_acc=0.8930 | val_loss=0.4896 val_acc=0.8845 val_mIoU=0.4284 | lr=1.00e-04 | time=82.3s
+  -> Saved best model so far (val_loss=0.4896)
+                                                                                                         
+Epoch 19/200 | train_loss=0.3882 train_acc=0.8955 | val_loss=0.4905 val_acc=0.8850 val_mIoU=0.4276 | lr=1.00e-04 | time=82.0s
+                                                                                                         
+Epoch 20/200 | train_loss=0.3832 train_acc=0.8969 | val_loss=0.4853 val_acc=0.8875 val_mIoU=0.4326 | lr=1.00e-04 | time=81.6s
+  -> Saved best model so far (val_loss=0.4853)
+                                                                                                         
+Epoch 21/200 | train_loss=0.3807 train_acc=0.8981 | val_loss=0.4733 val_acc=0.8883 val_mIoU=0.4423 | lr=1.00e-04 | time=81.8s
+  -> Saved best model so far (val_loss=0.4733)
+                                                                                                         
+Epoch 22/200 | train_loss=0.3723 train_acc=0.8998 | val_loss=0.4766 val_acc=0.8893 val_mIoU=0.4389 | lr=1.00e-04 | time=81.9s
+                                                                                                         
+Epoch 23/200 | train_loss=0.3656 train_acc=0.8998 | val_loss=0.4734 val_acc=0.8897 val_mIoU=0.4434 | lr=1.00e-04 | time=82.1s
+                                                                                                         
+Epoch 24/200 | train_loss=0.3625 train_acc=0.9018 | val_loss=0.4747 val_acc=0.8891 val_mIoU=0.4415 | lr=1.00e-04 | time=82.3s
+                                                                                                         
+Epoch 25/200 | train_loss=0.3647 train_acc=0.9014 | val_loss=0.4750 val_acc=0.8894 val_mIoU=0.4414 | lr=5.00e-05 | time=82.3s
+                                                                                                         
+Epoch 26/200 | train_loss=0.3551 train_acc=0.9037 | val_loss=0.4702 val_acc=0.8919 val_mIoU=0.4461 | lr=5.00e-05 | time=82.5s
+  -> Saved best model so far (val_loss=0.4702)
+                                                                                                         
+Epoch 27/200 | train_loss=0.3483 train_acc=0.9049 | val_loss=0.4646 val_acc=0.8919 val_mIoU=0.4503 | lr=5.00e-05 | time=81.9s
+  -> Saved best model so far (val_loss=0.4646)
+                                                                                                         
+Epoch 28/200 | train_loss=0.3470 train_acc=0.9062 | val_loss=0.4594 val_acc=0.8927 val_mIoU=0.4556 | lr=5.00e-05 | time=82.3s
+  -> Saved best model so far (val_loss=0.4594)
+                                                                                                         
+Epoch 29/200 | train_loss=0.3430 train_acc=0.9073 | val_loss=0.4590 val_acc=0.8939 val_mIoU=0.4557 | lr=5.00e-05 | time=82.6s
+  -> Saved best model so far (val_loss=0.4590)
+                                                                                                         
+Epoch 30/200 | train_loss=0.3405 train_acc=0.9080 | val_loss=0.4628 val_acc=0.8925 val_mIoU=0.4528 | lr=5.00e-05 | time=82.3s
+                                                                                                         
+Epoch 31/200 | train_loss=0.3359 train_acc=0.9093 | val_loss=0.4593 val_acc=0.8939 val_mIoU=0.4562 | lr=5.00e-05 | time=82.3s
+                                                                                                         
+Epoch 32/200 | train_loss=0.3335 train_acc=0.9093 | val_loss=0.4611 val_acc=0.8938 val_mIoU=0.4543 | lr=5.00e-05 | time=82.4s
+                                                                                                         
+Epoch 33/200 | train_loss=0.3344 train_acc=0.9100 | val_loss=0.4558 val_acc=0.8941 val_mIoU=0.4586 | lr=5.00e-05 | time=81.7s
+  -> Saved best model so far (val_loss=0.4558)
+                                                                                                         
+Epoch 34/200 | train_loss=0.3250 train_acc=0.9111 | val_loss=0.4592 val_acc=0.8944 val_mIoU=0.4561 | lr=5.00e-05 | time=82.2s
+                                                                                                         
+Epoch 35/200 | train_loss=0.3232 train_acc=0.9120 | val_loss=0.4563 val_acc=0.8939 val_mIoU=0.4589 | lr=5.00e-05 | time=82.4s
+                                                                                                         
+Epoch 36/200 | train_loss=0.3276 train_acc=0.9098 | val_loss=0.4550 val_acc=0.8938 val_mIoU=0.4595 | lr=5.00e-05 | time=82.2s
+  -> Saved best model so far (val_loss=0.4550)
+                                                                                                         
+Epoch 37/200 | train_loss=0.3249 train_acc=0.9121 | val_loss=0.4525 val_acc=0.8957 val_mIoU=0.4621 | lr=5.00e-05 | time=81.6s
+  -> Saved best model so far (val_loss=0.4525)
+                                                                                                         
+Epoch 38/200 | train_loss=0.3149 train_acc=0.9123 | val_loss=0.4499 val_acc=0.8938 val_mIoU=0.4628 | lr=5.00e-05 | time=82.1s
+  -> Saved best model so far (val_loss=0.4499)
+                                                                                                         
+Epoch 39/200 | train_loss=0.3114 train_acc=0.9142 | val_loss=0.4466 val_acc=0.8968 val_mIoU=0.4659 | lr=5.00e-05 | time=82.7s
+  -> Saved best model so far (val_loss=0.4466)
+                                                                                                         
+Epoch 40/200 | train_loss=0.3116 train_acc=0.9152 | val_loss=0.4455 val_acc=0.8961 val_mIoU=0.4664 | lr=5.00e-05 | time=81.9s
+  -> Saved best model so far (val_loss=0.4455)
+                                                                                                         
+Epoch 41/200 | train_loss=0.3042 train_acc=0.9144 | val_loss=0.4462 val_acc=0.8967 val_mIoU=0.4670 | lr=5.00e-05 | time=81.9s
+                                                                                                         
+Epoch 42/200 | train_loss=0.3015 train_acc=0.9142 | val_loss=0.4443 val_acc=0.8974 val_mIoU=0.4681 | lr=5.00e-05 | time=81.7s
+  -> Saved best model so far (val_loss=0.4443)
+                                                                                                         
+Epoch 43/200 | train_loss=0.2939 train_acc=0.9164 | val_loss=0.4415 val_acc=0.8974 val_mIoU=0.4694 | lr=5.00e-05 | time=82.2s
+  -> Saved best model so far (val_loss=0.4415)
+                                                                                                         
+Epoch 44/200 | train_loss=0.2931 train_acc=0.9169 | val_loss=0.4392 val_acc=0.8974 val_mIoU=0.4728 | lr=5.00e-05 | time=81.9s
+  -> Saved best model so far (val_loss=0.4392)
+                                                                                                         
+Epoch 45/200 | train_loss=0.2906 train_acc=0.9174 | val_loss=0.4370 val_acc=0.8976 val_mIoU=0.4740 | lr=5.00e-05 | time=81.9s
+  -> Saved best model so far (val_loss=0.4370)
+                                                                                                         
+Epoch 46/200 | train_loss=0.2916 train_acc=0.9171 | val_loss=0.4372 val_acc=0.8977 val_mIoU=0.4742 | lr=5.00e-05 | time=82.1s
+                                                                                                         
+Epoch 47/200 | train_loss=0.2883 train_acc=0.9180 | val_loss=0.4371 val_acc=0.8982 val_mIoU=0.4748 | lr=5.00e-05 | time=82.1s
+                                                                                                         
+Epoch 48/200 | train_loss=0.2892 train_acc=0.9182 | val_loss=0.4347 val_acc=0.8982 val_mIoU=0.4773 | lr=5.00e-05 | time=81.8s
+  -> Saved best model so far (val_loss=0.4347)
+                                                                                                         
+Epoch 49/200 | train_loss=0.2847 train_acc=0.9177 | val_loss=0.4337 val_acc=0.8980 val_mIoU=0.4774 | lr=5.00e-05 | time=82.6s
+  -> Saved best model so far (val_loss=0.4337)
+                                                                                                         
+Epoch 50/200 | train_loss=0.2806 train_acc=0.9196 | val_loss=0.4335 val_acc=0.8987 val_mIoU=0.4781 | lr=5.00e-05 | time=82.3s
+  -> Saved best model so far (val_loss=0.4335)
+                                                                                                         
+Epoch 51/200 | train_loss=0.2907 train_acc=0.9187 | val_loss=0.4368 val_acc=0.8992 val_mIoU=0.4742 | lr=5.00e-05 | time=81.5s
+                                                                                                         
+Epoch 52/200 | train_loss=0.2837 train_acc=0.9197 | val_loss=0.4343 val_acc=0.8995 val_mIoU=0.4777 | lr=5.00e-05 | time=81.8s
+                                                                                                         
+Epoch 53/200 | train_loss=0.2830 train_acc=0.9193 | val_loss=0.4317 val_acc=0.8989 val_mIoU=0.4797 | lr=5.00e-05 | time=82.0s
+  -> Saved best model so far (val_loss=0.4317)
+                                                                                                         
+Epoch 54/200 | train_loss=0.2861 train_acc=0.9196 | val_loss=0.4352 val_acc=0.8993 val_mIoU=0.4761 | lr=5.00e-05 | time=81.8s
+                                                                                                         
+Epoch 55/200 | train_loss=0.2735 train_acc=0.9216 | val_loss=0.4356 val_acc=0.8990 val_mIoU=0.4753 | lr=5.00e-05 | time=81.9s
+                                                                                                         
+Epoch 56/200 | train_loss=0.2810 train_acc=0.9197 | val_loss=0.4330 val_acc=0.8992 val_mIoU=0.4772 | lr=5.00e-05 | time=81.9s
+                                                                                                         
+Epoch 57/200 | train_loss=0.2786 train_acc=0.9208 | val_loss=0.4307 val_acc=0.8993 val_mIoU=0.4806 | lr=5.00e-05 | time=82.0s
+  -> Saved best model so far (val_loss=0.4307)
+                                                                                                         
+Epoch 58/200 | train_loss=0.2710 train_acc=0.9206 | val_loss=0.4352 val_acc=0.8983 val_mIoU=0.4751 | lr=5.00e-05 | time=82.1s
+                                                                                                         
+Epoch 59/200 | train_loss=0.2698 train_acc=0.9206 | val_loss=0.4319 val_acc=0.8987 val_mIoU=0.4780 | lr=5.00e-05 | time=82.3s
+                                                                                                         
+Epoch 60/200 | train_loss=0.2611 train_acc=0.9219 | val_loss=0.4299 val_acc=0.8997 val_mIoU=0.4800 | lr=5.00e-05 | time=82.7s
+  -> Saved best model so far (val_loss=0.4299)
+                                                                                                         
+Epoch 61/200 | train_loss=0.2606 train_acc=0.9224 | val_loss=0.4279 val_acc=0.8989 val_mIoU=0.4815 | lr=5.00e-05 | time=81.7s
+  -> Saved best model so far (val_loss=0.4279)
+                                                                                                         
+Epoch 62/200 | train_loss=0.2571 train_acc=0.9225 | val_loss=0.4252 val_acc=0.9002 val_mIoU=0.4848 | lr=5.00e-05 | time=82.1s
+  -> Saved best model so far (val_loss=0.4252)
+                                                                                                         
+Epoch 63/200 | train_loss=0.2618 train_acc=0.9216 | val_loss=0.4275 val_acc=0.9000 val_mIoU=0.4817 | lr=5.00e-05 | time=81.9s
+                                                                                                         
+Epoch 64/200 | train_loss=0.2577 train_acc=0.9223 | val_loss=0.4282 val_acc=0.9002 val_mIoU=0.4819 | lr=5.00e-05 | time=82.4s
+                                                                                                         
+Epoch 65/200 | train_loss=0.2554 train_acc=0.9241 | val_loss=0.4244 val_acc=0.9003 val_mIoU=0.4854 | lr=5.00e-05 | time=81.8s
+  -> Saved best model so far (val_loss=0.4244)
+                                                                                                         
+Epoch 66/200 | train_loss=0.2638 train_acc=0.9226 | val_loss=0.4216 val_acc=0.8994 val_mIoU=0.4866 | lr=5.00e-05 | time=81.8s
+  -> Saved best model so far (val_loss=0.4216)
+                                                                                                         
+Epoch 67/200 | train_loss=0.2512 train_acc=0.9230 | val_loss=0.4237 val_acc=0.8999 val_mIoU=0.4858 | lr=5.00e-05 | time=82.0s
+                                                                                                         
+Epoch 68/200 | train_loss=0.2488 train_acc=0.9244 | val_loss=0.4213 val_acc=0.8991 val_mIoU=0.4877 | lr=5.00e-05 | time=82.1s
+  -> Saved best model so far (val_loss=0.4213)
+                                                                                                         
+Epoch 69/200 | train_loss=0.2474 train_acc=0.9243 | val_loss=0.4220 val_acc=0.8999 val_mIoU=0.4877 | lr=5.00e-05 | time=82.2s
+                                                                                                         
+Epoch 70/200 | train_loss=0.2489 train_acc=0.9244 | val_loss=0.4223 val_acc=0.9000 val_mIoU=0.4876 | lr=5.00e-05 | time=81.6s
+                                                                                                         
+Epoch 71/200 | train_loss=0.2597 train_acc=0.9244 | val_loss=0.4224 val_acc=0.8990 val_mIoU=0.4871 | lr=5.00e-05 | time=82.1s
+                                                                                                         
+Epoch 72/200 | train_loss=0.2474 train_acc=0.9253 | val_loss=0.4208 val_acc=0.9003 val_mIoU=0.4883 | lr=5.00e-05 | time=82.5s
+  -> Saved best model so far (val_loss=0.4208)
+                                                                                                         
+Epoch 73/200 | train_loss=0.2508 train_acc=0.9258 | val_loss=0.4186 val_acc=0.9013 val_mIoU=0.4911 | lr=5.00e-05 | time=82.3s
+  -> Saved best model so far (val_loss=0.4186)
+                                                                                                         
+Epoch 74/200 | train_loss=0.2515 train_acc=0.9252 | val_loss=0.4181 val_acc=0.9016 val_mIoU=0.4909 | lr=5.00e-05 | time=81.9s
+  -> Saved best model so far (val_loss=0.4181)
+                                                                                                         
+Epoch 75/200 | train_loss=0.2439 train_acc=0.9260 | val_loss=0.4204 val_acc=0.9001 val_mIoU=0.4882 | lr=5.00e-05 | time=81.8s
+                                                                                                         
+Epoch 76/200 | train_loss=0.2434 train_acc=0.9260 | val_loss=0.4180 val_acc=0.9007 val_mIoU=0.4909 | lr=5.00e-05 | time=82.3s
+  -> Saved best model so far (val_loss=0.4180)
+                                                                                                         
+Epoch 77/200 | train_loss=0.2443 train_acc=0.9260 | val_loss=0.4187 val_acc=0.9006 val_mIoU=0.4898 | lr=5.00e-05 | time=81.7s
+                                                                                                         
+Epoch 78/200 | train_loss=0.2482 train_acc=0.9251 | val_loss=0.4202 val_acc=0.9019 val_mIoU=0.4891 | lr=5.00e-05 | time=81.7s
+                                                                                                         
+Epoch 79/200 | train_loss=0.2450 train_acc=0.9268 | val_loss=0.4176 val_acc=0.9013 val_mIoU=0.4912 | lr=5.00e-05 | time=81.6s
+  -> Saved best model so far (val_loss=0.4176)
+                                                                                                         
+Epoch 80/200 | train_loss=0.2470 train_acc=0.9259 | val_loss=0.4191 val_acc=0.9015 val_mIoU=0.4902 | lr=5.00e-05 | time=81.4s
+                                                                                                         
+Epoch 81/200 | train_loss=0.2398 train_acc=0.9268 | val_loss=0.4153 val_acc=0.9020 val_mIoU=0.4936 | lr=5.00e-05 | time=81.9s
+  -> Saved best model so far (val_loss=0.4153)
+                                                                                                         
+Epoch 82/200 | train_loss=0.2441 train_acc=0.9269 | val_loss=0.4109 val_acc=0.9026 val_mIoU=0.4975 | lr=5.00e-05 | time=82.4s
+  -> Saved best model so far (val_loss=0.4109)
+                                                                                                         
+Epoch 83/200 | train_loss=0.2375 train_acc=0.9274 | val_loss=0.4147 val_acc=0.9022 val_mIoU=0.4943 | lr=5.00e-05 | time=82.1s
+                                                                                                         
+Epoch 84/200 | train_loss=0.2457 train_acc=0.9277 | val_loss=0.4172 val_acc=0.9014 val_mIoU=0.4922 | lr=5.00e-05 | time=82.0s
+                                                                                                         
+Epoch 85/200 | train_loss=0.2432 train_acc=0.9278 | val_loss=0.4122 val_acc=0.9024 val_mIoU=0.4958 | lr=5.00e-05 | time=82.2s
+                                                                                                         
+Epoch 86/200 | train_loss=0.2363 train_acc=0.9279 | val_loss=0.4119 val_acc=0.9013 val_mIoU=0.4954 | lr=2.50e-05 | time=81.7s
+                                                                                                         
+Epoch 87/200 | train_loss=0.2381 train_acc=0.9283 | val_loss=0.4106 val_acc=0.9027 val_mIoU=0.4975 | lr=2.50e-05 | time=81.8s
+  -> Saved best model so far (val_loss=0.4106)
+                                                                                                         
+Epoch 88/200 | train_loss=0.2333 train_acc=0.9294 | val_loss=0.4107 val_acc=0.9025 val_mIoU=0.4975 | lr=2.50e-05 | time=82.2s
+                                                                                                         
+Epoch 89/200 | train_loss=0.2313 train_acc=0.9295 | val_loss=0.4098 val_acc=0.9020 val_mIoU=0.4981 | lr=2.50e-05 | time=82.0s
+  -> Saved best model so far (val_loss=0.4098)
+                                                                                                         
+Epoch 90/200 | train_loss=0.2366 train_acc=0.9298 | val_loss=0.4077 val_acc=0.9029 val_mIoU=0.4999 | lr=2.50e-05 | time=82.2s
+  -> Saved best model so far (val_loss=0.4077)
+                                                                                                         
+Epoch 91/200 | train_loss=0.2370 train_acc=0.9293 | val_loss=0.4091 val_acc=0.9027 val_mIoU=0.4991 | lr=2.50e-05 | time=81.9s
+                                                                                                         
+Epoch 92/200 | train_loss=0.2369 train_acc=0.9299 | val_loss=0.4101 val_acc=0.9024 val_mIoU=0.4978 | lr=2.50e-05 | time=82.4s
+                                                                                                         
+Epoch 93/200 | train_loss=0.2338 train_acc=0.9295 | val_loss=0.4102 val_acc=0.9024 val_mIoU=0.4981 | lr=2.50e-05 | time=82.2s
+                                                                                                         
+Epoch 94/200 | train_loss=0.2287 train_acc=0.9293 | val_loss=0.4097 val_acc=0.9024 val_mIoU=0.4980 | lr=1.25e-05 | time=81.9s
+                                                                                                         
+Epoch 95/200 | train_loss=0.2268 train_acc=0.9305 | val_loss=0.4098 val_acc=0.9027 val_mIoU=0.4983 | lr=1.25e-05 | time=82.3s
+                                                                                                         
+Epoch 96/200 | train_loss=0.2313 train_acc=0.9302 | val_loss=0.4075 val_acc=0.9030 val_mIoU=0.5002 | lr=1.25e-05 | time=82.6s
+  -> Saved best model so far (val_loss=0.4075)
+                                                                                                         
+Epoch 97/200 | train_loss=0.2269 train_acc=0.9312 | val_loss=0.4073 val_acc=0.9031 val_mIoU=0.5007 | lr=1.25e-05 | time=82.7s
+  -> Saved best model so far (val_loss=0.4073)
+                                                                                                         
+Epoch 98/200 | train_loss=0.2273 train_acc=0.9313 | val_loss=0.4099 val_acc=0.9027 val_mIoU=0.4982 | lr=1.25e-05 | time=83.0s
+                                                                                                         
+Epoch 99/200 | train_loss=0.2322 train_acc=0.9304 | val_loss=0.4099 val_acc=0.9027 val_mIoU=0.4982 | lr=1.25e-05 | time=82.2s
+                                                                                                          
+Epoch 100/200 | train_loss=0.2241 train_acc=0.9312 | val_loss=0.4100 val_acc=0.9029 val_mIoU=0.4981 | lr=1.25e-05 | time=82.5s
+                                                                                                          
+Epoch 101/200 | train_loss=0.2281 train_acc=0.9314 | val_loss=0.4098 val_acc=0.9026 val_mIoU=0.4982 | lr=6.25e-06 | time=82.3s
+                                                                                                          
+Epoch 102/200 | train_loss=0.2242 train_acc=0.9313 | val_loss=0.4104 val_acc=0.9031 val_mIoU=0.4980 | lr=6.25e-06 | time=82.9s
+                                                                                                          
+Epoch 103/200 | train_loss=0.2291 train_acc=0.9307 | val_loss=0.4093 val_acc=0.9033 val_mIoU=0.4989 | lr=6.25e-06 | time=81.9s
+                                                                                                          
+Epoch 104/200 | train_loss=0.2238 train_acc=0.9323 | val_loss=0.4093 val_acc=0.9031 val_mIoU=0.4988 | lr=6.25e-06 | time=82.4s
+                                                                                                          
+Epoch 105/200 | train_loss=0.2301 train_acc=0.9314 | val_loss=0.4097 val_acc=0.9028 val_mIoU=0.4983 | lr=3.13e-06 | time=82.2s
+                                                                                                          
+Epoch 106/200 | train_loss=0.2204 train_acc=0.9325 | val_loss=0.4094 val_acc=0.9031 val_mIoU=0.4987 | lr=3.13e-06 | time=81.8s
+                                                                                                          
+Epoch 107/200 | train_loss=0.2243 train_acc=0.9318 | val_loss=0.4084 val_acc=0.9032 val_mIoU=0.4994 | lr=3.13e-06 | time=82.2s
+
+Early stopping: no improvement in val_loss for 10 consecutive epochs.
+Best val_loss was: 0.4073
